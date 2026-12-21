@@ -1,0 +1,579 @@
+row_id	category	source	because_of_test_id	kind
+a_0004	ORIGINAL	me ne mwane Fulasi	a_0004	exact
+a_0018	ORIGINAL	maa wôkh dia	a_0018	exact
+a_0023	ORIGINAL	ma wôkh évé	a_0023	exact
+a_0372	ORIGINAL	a bôm	a_0372	exact
+a_0429	ORIGINAL	a vèn	a_0429	exact
+a_0255	ORIGINAL	ma yene wa	a_0255	exact
+a_0288	ORIGINAL	wa bele mono ?	a_0288	exact
+a_0290	ORIGINAL	a dzeng nten	a_0290	exact
+a_0297	ORIGINAL	bi bele nten	a_0297	exact
+a_0485	ORIGINAL	wa lere	a_0485	exact
+syn_0005	ORIGINAL	ma dzeng bidzi	syn_0005	exact
+syn_0006	ORIGINAL	wa dzeng bidzi	syn_0006	exact
+syn_0007	ORIGINAL	a dzeng bidzi	syn_0007	exact
+syn_0008	ORIGINAL	bi dzeng bidzi	syn_0008	exact
+syn_0009	ORIGINAL	mi dzeng bidzi	syn_0009	exact
+syn_0010	ORIGINAL	be dzeng bidzi	syn_0010	exact
+syn_0015	ORIGINAL	be dzeng mono	syn_0015	exact
+syn_0016	ORIGINAL	ma dzeng nten	syn_0016	exact
+syn_0017	ORIGINAL	wa dzeng nten	syn_0017	exact
+syn_0018	ORIGINAL	bi dzeng nten	syn_0018	exact
+syn_0019	ORIGINAL	mi dzeng nten	syn_0019	exact
+syn_0020	ORIGINAL	be dzeng nten	syn_0020	exact
+syn_0026	ORIGINAL	be dzeng mfekh	syn_0026	exact
+syn_0032	ORIGINAL	be dzeng sikôlô	syn_0032	exact
+syn_0036	ORIGINAL	be dzeng abak	syn_0036	exact
+syn_0041	ORIGINAL	be dzeng ebeign	syn_0041	exact
+syn_0047	ORIGINAL	be dzeng étile	syn_0047	exact
+syn_0053	ORIGINAL	be dzeng wune	syn_0053	exact
+syn_0059	ORIGINAL	be dzeng a nda	syn_0059	exact
+syn_0063	ORIGINAL	bi bele bidzi	syn_0063	exact
+syn_0069	ORIGINAL	bi bele mono	syn_0069	exact
+syn_0076	ORIGINAL	bi bele mfekh	syn_0076	exact
+syn_0087	ORIGINAL	bi bele abak	syn_0087	exact
+syn_0093	ORIGINAL	bi bele ebeign	syn_0093	exact
+syn_0099	ORIGINAL	bi bele étile	syn_0099	exact
+syn_0105	ORIGINAL	bi bele wune	syn_0105	exact
+syn_0111	ORIGINAL	bi bele a nda	syn_0111	exact
+syn_0118	ORIGINAL	mi kus bidzi	syn_0118	exact
+syn_0120	ORIGINAL	ma kus nten	syn_0120	exact
+syn_0121	ORIGINAL	wa kus nten	syn_0121	exact
+syn_0122	ORIGINAL	a kus nten	syn_0122	exact
+syn_0123	ORIGINAL	bi kus nten	syn_0123	exact
+syn_0124	ORIGINAL	mi kus nten	syn_0124	exact
+syn_0125	ORIGINAL	be kus nten	syn_0125	exact
+syn_0130	ORIGINAL	mi kus mfekh	syn_0130	exact
+syn_0136	ORIGINAL	mi kus abak	syn_0136	exact
+syn_0142	ORIGINAL	mi kus ebeign	syn_0142	exact
+syn_0148	ORIGINAL	mi kus étile	syn_0148	exact
+syn_0154	ORIGINAL	mi kus wune	syn_0154	exact
+syn_0160	ORIGINAL	mi kus a nda	syn_0160	exact
+syn_0162	ORIGINAL	ma kuan bidzi	syn_0162	exact
+syn_0163	ORIGINAL	wa kuan bidzi	syn_0163	exact
+syn_0164	ORIGINAL	a kuan bidzi	syn_0164	exact
+syn_0165	ORIGINAL	bi kuan bidzi	syn_0165	exact
+syn_0166	ORIGINAL	mi kuan bidzi	syn_0166	exact
+syn_0167	ORIGINAL	be kuan bidzi	syn_0167	exact
+syn_0169	ORIGINAL	wa kuan nten	syn_0169	exact
+syn_0175	ORIGINAL	wa kuan mfekh	syn_0175	exact
+syn_0181	ORIGINAL	wa kuan abak	syn_0181	exact
+syn_0187	ORIGINAL	wa kuan ebeign	syn_0187	exact
+syn_0193	ORIGINAL	wa kuan étile	syn_0193	exact
+syn_0199	ORIGINAL	wa kuan wune	syn_0199	exact
+syn_0205	ORIGINAL	wa kuan a nda	syn_0205	exact
+ext_0060	ORIGINAL	be segn	ext_0060	exact
+ext_0066	ORIGINAL	be avegh	ext_0066	exact
+ext_0077	ORIGINAL	mi bin	ext_0077	exact
+ext_0088	ORIGINAL	bi dzoghe	ext_0088	exact
+ext_0107	ORIGINAL	mi nyum	ext_0107	exact
+ext_0162	ORIGINAL	mi nene	ext_0162	exact
+ext_0178	ORIGINAL	be som	ext_0178	exact
+ext_0179	ORIGINAL	bi soman	ext_0179	exact
+ext_0202	ORIGINAL	be tele	ext_0202	exact
+ext_0219	ORIGINAL	mi vang	ext_0219	exact
+ext_0222	ORIGINAL	mi vakh	ext_0222	exact
+ext_0251	ORIGINAL	bi wène	ext_0251	exact
+ext_0255	ORIGINAL	mi wele	ext_0255	exact
+ctx_0003	ORIGINAL	mbolo, me ne mwane Fulasi	a_0004	embedded_in_longer_row
+ctx_0028	ORIGINAL	mbolo, bi bele nten	a_0297	embedded_in_longer_row
+ctx_0029	ORIGINAL	mbolo, ma wôkh évé	a_0023	embedded_in_longer_row
+ctx_0046	ORIGINAL	mbolo, ma yene wa	a_0255	embedded_in_longer_row
+ctx_0061	ORIGINAL	mbolo, maa wôkh dia	a_0018	embedded_in_longer_row
+ctx_0087	ORIGINAL	akiba, bi bele nten	a_0297	embedded_in_longer_row
+ctx_0088	ORIGINAL	akiba, ma wôkh évé	a_0023	embedded_in_longer_row
+ctx_0104	ORIGINAL	akiba, me ne mwane Fulasi	a_0004	embedded_in_longer_row
+ctx_0106	ORIGINAL	akiba, ma yene wa	a_0255	embedded_in_longer_row
+ctx_0121	ORIGINAL	akiba, maa wôkh dia	a_0018	embedded_in_longer_row
+ctx_0147	ORIGINAL	owe, bi bele nten	a_0297	embedded_in_longer_row
+ctx_0148	ORIGINAL	owe, ma wôkh évé	a_0023	embedded_in_longer_row
+ctx_0164	ORIGINAL	owe, me ne mwane Fulasi	a_0004	embedded_in_longer_row
+ctx_0166	ORIGINAL	owe, ma yene wa	a_0255	embedded_in_longer_row
+ctx_0181	ORIGINAL	owe, maa wôkh dia	a_0018	embedded_in_longer_row
+ctx_0207	ORIGINAL	koko, bi bele nten	a_0297	embedded_in_longer_row
+ctx_0208	ORIGINAL	koko, ma wôkh évé	a_0023	embedded_in_longer_row
+ctx_0224	ORIGINAL	koko, me ne mwane Fulasi	a_0004	embedded_in_longer_row
+ctx_0226	ORIGINAL	koko, ma yene wa	a_0255	embedded_in_longer_row
+ctx_0241	ORIGINAL	koko, maa wôkh dia	a_0018	embedded_in_longer_row
+aug_00006	AUG_PARADIGME	wa dzo	aug_00006	exact
+aug_00049	AUG_PARADIGME	ma wôkh	aug_00049	exact
+aug_00060	AUG_PARADIGME	a yame	aug_00060	exact
+aug_00086	AUG_PARADIGME	mi akom	aug_00086	exact
+aug_00093	AUG_GRILLE	be dzeng skôs	aug_00093	exact
+aug_00099	AUG_GRILLE	be dzeng efêgna	aug_00099	exact
+aug_00105	AUG_GRILLE	be dzeng ndjas	aug_00105	exact
+aug_00111	AUG_GRILLE	be dzeng nten éti	aug_00111	exact
+aug_00117	AUG_GRILLE	be dzeng efime bi nten	aug_00117	exact
+aug_00123	AUG_GRILLE	be dzeng efime bi kang	aug_00123	exact
+aug_00130	AUG_GRILLE	ma bele skôs	aug_00130	exact
+aug_00131	AUG_GRILLE	wa bele skôs	aug_00131	exact
+aug_00132	AUG_GRILLE	a bele skôs	aug_00132	exact
+aug_00133	AUG_GRILLE	bi bele skôs	aug_00133	exact
+aug_00134	AUG_GRILLE	mi bele skôs	aug_00134	exact
+aug_00135	AUG_GRILLE	be bele skôs	aug_00135	exact
+aug_00139	AUG_GRILLE	bi bele efêgna	aug_00139	exact
+aug_00145	AUG_GRILLE	bi bele ndjas	aug_00145	exact
+aug_00150	AUG_GRILLE	bi bele nten éti	aug_00150	exact
+aug_00156	AUG_GRILLE	bi bele efime bi nten	aug_00156	exact
+aug_00162	AUG_GRILLE	bi bele efime bi kang	aug_00162	exact
+aug_00175	AUG_GRILLE	mi kus skôs	aug_00175	exact
+aug_00181	AUG_GRILLE	mi kus efêgna	aug_00181	exact
+aug_00183	AUG_GRILLE	ma kus ndjas	aug_00183	exact
+aug_00184	AUG_GRILLE	wa kus ndjas	aug_00184	exact
+aug_00185	AUG_GRILLE	a kus ndjas	aug_00185	exact
+aug_00186	AUG_GRILLE	bi kus ndjas	aug_00186	exact
+aug_00187	AUG_GRILLE	mi kus ndjas	aug_00187	exact
+aug_00188	AUG_GRILLE	be kus ndjas	aug_00188	exact
+aug_00193	AUG_GRILLE	mi kus nten éti	aug_00193	exact
+aug_00199	AUG_GRILLE	mi kus efime bi nten	aug_00199	exact
+aug_00205	AUG_GRILLE	mi kus efime bi kang	aug_00205	exact
+aug_00214	AUG_GRILLE	wa kuan skôs	aug_00214	exact
+aug_00220	AUG_GRILLE	wa kuan efêgna	aug_00220	exact
+aug_00226	AUG_GRILLE	wa kuan ndjas	aug_00226	exact
+aug_00232	AUG_GRILLE	wa kuan nten éti	aug_00232	exact
+aug_00238	AUG_GRILLE	wa kuan efime bi nten	aug_00238	exact
+aug_00244	AUG_GRILLE	wa kuan efime bi kang	aug_00244	exact
+aug_00395	SALUTATION_PHRASE	mbolo, wa bele mono ?	a_0288	embedded_in_longer_row
+aug_00414	SALUTATION_PHRASE	mbolo, wa dzo	aug_00006	embedded_in_longer_row
+aug_00497	SALUTATION_PHRASE	mbolo, mi nyum	ext_0107	embedded_in_longer_row
+aug_00519	SALUTATION_PHRASE	mbolo, a bôm	a_0372	embedded_in_longer_row
+aug_00529	SALUTATION_PHRASE	mbolo, ma wôkh	aug_00049	embedded_in_longer_row
+aug_00555	SALUTATION_PHRASE	mbolo, a yame	aug_00060	embedded_in_longer_row
+aug_00581	SALUTATION_PHRASE	mbolo, mi bin	ext_0077	embedded_in_longer_row
+aug_00604	SALUTATION_PHRASE	mbolo, bi dzoghe	ext_0088	embedded_in_longer_row
+aug_00632	SALUTATION_PHRASE	mbolo, wa lere	a_0485	embedded_in_longer_row
+aug_00665	SALUTATION_PHRASE	mbolo, mi nene	ext_0162	embedded_in_longer_row
+aug_00708	SALUTATION_PHRASE	mbolo, be som	ext_0178	embedded_in_longer_row
+aug_00724	SALUTATION_PHRASE	mbolo, bi soman	ext_0179	embedded_in_longer_row
+aug_00768	SALUTATION_PHRASE	mbolo, be tele	ext_0202	embedded_in_longer_row
+aug_00803	SALUTATION_PHRASE	mbolo, mi vang	ext_0219	embedded_in_longer_row
+aug_00809	SALUTATION_PHRASE	mbolo, mi vakh	ext_0222	embedded_in_longer_row
+aug_00825	SALUTATION_PHRASE	mbolo, a vèn	a_0429	embedded_in_longer_row
+aug_00849	SALUTATION_PHRASE	mbolo, bi wène	ext_0251	embedded_in_longer_row
+aug_00856	SALUTATION_PHRASE	mbolo, mi wele	ext_0255	embedded_in_longer_row
+aug_00965	SALUTATION_PHRASE	mbolo, be segn	ext_0060	embedded_in_longer_row
+aug_00977	SALUTATION_PHRASE	mbolo, be avegh	ext_0066	embedded_in_longer_row
+aug_01012	SALUTATION_PHRASE	mbolo, mi akom	aug_00086	embedded_in_longer_row
+aug_01038	SALUTATION_PHRASE	mbolo, ma dzeng bidzi	syn_0005	embedded_in_longer_row
+aug_01039	SALUTATION_PHRASE	mbolo, wa dzeng bidzi	syn_0006	embedded_in_longer_row
+aug_01040	SALUTATION_PHRASE	mbolo, a dzeng bidzi	syn_0007	embedded_in_longer_row
+aug_01041	SALUTATION_PHRASE	mbolo, bi dzeng bidzi	syn_0008	embedded_in_longer_row
+aug_01042	SALUTATION_PHRASE	mbolo, mi dzeng bidzi	syn_0009	embedded_in_longer_row
+aug_01043	SALUTATION_PHRASE	mbolo, be dzeng bidzi	syn_0010	embedded_in_longer_row
+aug_01044	SALUTATION_PHRASE	mbolo, ma dzeng nten	syn_0016	embedded_in_longer_row
+aug_01045	SALUTATION_PHRASE	mbolo, wa dzeng nten	syn_0017	embedded_in_longer_row
+aug_01046	SALUTATION_PHRASE	mbolo, a dzeng nten	a_0290	embedded_in_longer_row
+aug_01047	SALUTATION_PHRASE	mbolo, bi dzeng nten	syn_0018	embedded_in_longer_row
+aug_01048	SALUTATION_PHRASE	mbolo, mi dzeng nten	syn_0019	embedded_in_longer_row
+aug_01049	SALUTATION_PHRASE	mbolo, be dzeng nten	syn_0020	embedded_in_longer_row
+aug_01055	SALUTATION_PHRASE	mbolo, be dzeng mfekh	syn_0026	embedded_in_longer_row
+aug_01059	SALUTATION_PHRASE	mbolo, be dzeng abak	syn_0036	embedded_in_longer_row
+aug_01064	SALUTATION_PHRASE	mbolo, be dzeng ebeign	syn_0041	embedded_in_longer_row
+aug_01070	SALUTATION_PHRASE	mbolo, be dzeng étile	syn_0047	embedded_in_longer_row
+aug_01076	SALUTATION_PHRASE	mbolo, be dzeng wune	syn_0053	embedded_in_longer_row
+aug_01082	SALUTATION_PHRASE	mbolo, be dzeng a nda	syn_0059	embedded_in_longer_row
+aug_01088	SALUTATION_PHRASE	mbolo, be dzeng skôs	aug_00093	embedded_in_longer_row
+aug_01094	SALUTATION_PHRASE	mbolo, be dzeng efêgna	aug_00099	embedded_in_longer_row
+aug_01100	SALUTATION_PHRASE	mbolo, be dzeng ndjas	aug_00105	embedded_in_longer_row
+aug_01106	SALUTATION_PHRASE	mbolo, be dzeng nten éti	aug_00111	embedded_in_longer_row
+aug_01112	SALUTATION_PHRASE	mbolo, be dzeng efime bi nten	aug_00117	embedded_in_longer_row
+aug_01118	SALUTATION_PHRASE	mbolo, be dzeng efime bi kang	aug_00123	embedded_in_longer_row
+aug_01130	SALUTATION_PHRASE	mbolo, be dzeng mono	syn_0015	embedded_in_longer_row
+aug_01136	SALUTATION_PHRASE	mbolo, be dzeng sikôlô	syn_0032	embedded_in_longer_row
+aug_01140	SALUTATION_PHRASE	mbolo, bi bele bidzi	syn_0063	embedded_in_longer_row
+aug_01149	SALUTATION_PHRASE	mbolo, bi bele mfekh	syn_0076	embedded_in_longer_row
+aug_01155	SALUTATION_PHRASE	mbolo, bi bele abak	syn_0087	embedded_in_longer_row
+aug_01161	SALUTATION_PHRASE	mbolo, bi bele ebeign	syn_0093	embedded_in_longer_row
+aug_01167	SALUTATION_PHRASE	mbolo, bi bele étile	syn_0099	embedded_in_longer_row
+aug_01173	SALUTATION_PHRASE	mbolo, bi bele wune	syn_0105	embedded_in_longer_row
+aug_01179	SALUTATION_PHRASE	mbolo, bi bele a nda	syn_0111	embedded_in_longer_row
+aug_01182	SALUTATION_PHRASE	mbolo, ma bele skôs	aug_00130	embedded_in_longer_row
+aug_01183	SALUTATION_PHRASE	mbolo, wa bele skôs	aug_00131	embedded_in_longer_row
+aug_01184	SALUTATION_PHRASE	mbolo, a bele skôs	aug_00132	embedded_in_longer_row
+aug_01185	SALUTATION_PHRASE	mbolo, bi bele skôs	aug_00133	embedded_in_longer_row
+aug_01186	SALUTATION_PHRASE	mbolo, mi bele skôs	aug_00134	embedded_in_longer_row
+aug_01187	SALUTATION_PHRASE	mbolo, be bele skôs	aug_00135	embedded_in_longer_row
+aug_01191	SALUTATION_PHRASE	mbolo, bi bele efêgna	aug_00139	embedded_in_longer_row
+aug_01197	SALUTATION_PHRASE	mbolo, bi bele ndjas	aug_00145	embedded_in_longer_row
+aug_01202	SALUTATION_PHRASE	mbolo, bi bele nten éti	aug_00150	embedded_in_longer_row
+aug_01208	SALUTATION_PHRASE	mbolo, bi bele efime bi nten	aug_00156	embedded_in_longer_row
+aug_01214	SALUTATION_PHRASE	mbolo, bi bele efime bi kang	aug_00162	embedded_in_longer_row
+aug_01225	SALUTATION_PHRASE	mbolo, bi bele mono	syn_0069	embedded_in_longer_row
+aug_01232	SALUTATION_PHRASE	mbolo, mi kus bidzi	syn_0118	embedded_in_longer_row
+aug_01234	SALUTATION_PHRASE	mbolo, ma kus nten	syn_0120	embedded_in_longer_row
+aug_01235	SALUTATION_PHRASE	mbolo, wa kus nten	syn_0121	embedded_in_longer_row
+aug_01236	SALUTATION_PHRASE	mbolo, a kus nten	syn_0122	embedded_in_longer_row
+aug_01237	SALUTATION_PHRASE	mbolo, bi kus nten	syn_0123	embedded_in_longer_row
+aug_01238	SALUTATION_PHRASE	mbolo, mi kus nten	syn_0124	embedded_in_longer_row
+aug_01239	SALUTATION_PHRASE	mbolo, be kus nten	syn_0125	embedded_in_longer_row
+aug_01244	SALUTATION_PHRASE	mbolo, mi kus mfekh	syn_0130	embedded_in_longer_row
+aug_01250	SALUTATION_PHRASE	mbolo, mi kus abak	syn_0136	embedded_in_longer_row
+aug_01256	SALUTATION_PHRASE	mbolo, mi kus ebeign	syn_0142	embedded_in_longer_row
+aug_01262	SALUTATION_PHRASE	mbolo, mi kus étile	syn_0148	embedded_in_longer_row
+aug_01268	SALUTATION_PHRASE	mbolo, mi kus wune	syn_0154	embedded_in_longer_row
+aug_01274	SALUTATION_PHRASE	mbolo, mi kus a nda	syn_0160	embedded_in_longer_row
+aug_01280	SALUTATION_PHRASE	mbolo, mi kus skôs	aug_00175	embedded_in_longer_row
+aug_01286	SALUTATION_PHRASE	mbolo, mi kus efêgna	aug_00181	embedded_in_longer_row
+aug_01288	SALUTATION_PHRASE	mbolo, ma kus ndjas	aug_00183	embedded_in_longer_row
+aug_01289	SALUTATION_PHRASE	mbolo, wa kus ndjas	aug_00184	embedded_in_longer_row
+aug_01290	SALUTATION_PHRASE	mbolo, a kus ndjas	aug_00185	embedded_in_longer_row
+aug_01291	SALUTATION_PHRASE	mbolo, bi kus ndjas	aug_00186	embedded_in_longer_row
+aug_01292	SALUTATION_PHRASE	mbolo, mi kus ndjas	aug_00187	embedded_in_longer_row
+aug_01293	SALUTATION_PHRASE	mbolo, be kus ndjas	aug_00188	embedded_in_longer_row
+aug_01298	SALUTATION_PHRASE	mbolo, mi kus nten éti	aug_00193	embedded_in_longer_row
+aug_01304	SALUTATION_PHRASE	mbolo, mi kus efime bi nten	aug_00199	embedded_in_longer_row
+aug_01310	SALUTATION_PHRASE	mbolo, mi kus efime bi kang	aug_00205	embedded_in_longer_row
+aug_01318	SALUTATION_PHRASE	mbolo, ma kuan bidzi	syn_0162	embedded_in_longer_row
+aug_01319	SALUTATION_PHRASE	mbolo, wa kuan bidzi	syn_0163	embedded_in_longer_row
+aug_01320	SALUTATION_PHRASE	mbolo, a kuan bidzi	syn_0164	embedded_in_longer_row
+aug_01321	SALUTATION_PHRASE	mbolo, bi kuan bidzi	syn_0165	embedded_in_longer_row
+aug_01322	SALUTATION_PHRASE	mbolo, mi kuan bidzi	syn_0166	embedded_in_longer_row
+aug_01323	SALUTATION_PHRASE	mbolo, be kuan bidzi	syn_0167	embedded_in_longer_row
+aug_01325	SALUTATION_PHRASE	mbolo, wa kuan nten	syn_0169	embedded_in_longer_row
+aug_01331	SALUTATION_PHRASE	mbolo, wa kuan mfekh	syn_0175	embedded_in_longer_row
+aug_01337	SALUTATION_PHRASE	mbolo, wa kuan abak	syn_0181	embedded_in_longer_row
+aug_01343	SALUTATION_PHRASE	mbolo, wa kuan ebeign	syn_0187	embedded_in_longer_row
+aug_01349	SALUTATION_PHRASE	mbolo, wa kuan étile	syn_0193	embedded_in_longer_row
+aug_01355	SALUTATION_PHRASE	mbolo, wa kuan wune	syn_0199	embedded_in_longer_row
+aug_01361	SALUTATION_PHRASE	mbolo, wa kuan a nda	syn_0205	embedded_in_longer_row
+aug_01367	SALUTATION_PHRASE	mbolo, wa kuan skôs	aug_00214	embedded_in_longer_row
+aug_01373	SALUTATION_PHRASE	mbolo, wa kuan efêgna	aug_00220	embedded_in_longer_row
+aug_01379	SALUTATION_PHRASE	mbolo, wa kuan ndjas	aug_00226	embedded_in_longer_row
+aug_01385	SALUTATION_PHRASE	mbolo, wa kuan nten éti	aug_00232	embedded_in_longer_row
+aug_01391	SALUTATION_PHRASE	mbolo, wa kuan efime bi nten	aug_00238	embedded_in_longer_row
+aug_01397	SALUTATION_PHRASE	mbolo, wa kuan efime bi kang	aug_00244	embedded_in_longer_row
+aug_01560	MERCI_PHRASE	akiba, wa bele mono ?	a_0288	embedded_in_longer_row
+aug_01579	MERCI_PHRASE	akiba, wa dzo	aug_00006	embedded_in_longer_row
+aug_01662	MERCI_PHRASE	akiba, mi nyum	ext_0107	embedded_in_longer_row
+aug_01684	MERCI_PHRASE	akiba, a bôm	a_0372	embedded_in_longer_row
+aug_01694	MERCI_PHRASE	akiba, ma wôkh	aug_00049	embedded_in_longer_row
+aug_01720	MERCI_PHRASE	akiba, a yame	aug_00060	embedded_in_longer_row
+aug_01746	MERCI_PHRASE	akiba, mi bin	ext_0077	embedded_in_longer_row
+aug_01769	MERCI_PHRASE	akiba, bi dzoghe	ext_0088	embedded_in_longer_row
+aug_01797	MERCI_PHRASE	akiba, wa lere	a_0485	embedded_in_longer_row
+aug_01830	MERCI_PHRASE	akiba, mi nene	ext_0162	embedded_in_longer_row
+aug_01873	MERCI_PHRASE	akiba, be som	ext_0178	embedded_in_longer_row
+aug_01889	MERCI_PHRASE	akiba, bi soman	ext_0179	embedded_in_longer_row
+aug_01933	MERCI_PHRASE	akiba, be tele	ext_0202	embedded_in_longer_row
+aug_01968	MERCI_PHRASE	akiba, mi vang	ext_0219	embedded_in_longer_row
+aug_01974	MERCI_PHRASE	akiba, mi vakh	ext_0222	embedded_in_longer_row
+aug_01990	MERCI_PHRASE	akiba, a vèn	a_0429	embedded_in_longer_row
+aug_02014	MERCI_PHRASE	akiba, bi wène	ext_0251	embedded_in_longer_row
+aug_02021	MERCI_PHRASE	akiba, mi wele	ext_0255	embedded_in_longer_row
+aug_02130	MERCI_PHRASE	akiba, be segn	ext_0060	embedded_in_longer_row
+aug_02142	MERCI_PHRASE	akiba, be avegh	ext_0066	embedded_in_longer_row
+aug_02177	MERCI_PHRASE	akiba, mi akom	aug_00086	embedded_in_longer_row
+aug_02203	MERCI_PHRASE	akiba, ma dzeng bidzi	syn_0005	embedded_in_longer_row
+aug_02204	MERCI_PHRASE	akiba, wa dzeng bidzi	syn_0006	embedded_in_longer_row
+aug_02205	MERCI_PHRASE	akiba, a dzeng bidzi	syn_0007	embedded_in_longer_row
+aug_02206	MERCI_PHRASE	akiba, bi dzeng bidzi	syn_0008	embedded_in_longer_row
+aug_02207	MERCI_PHRASE	akiba, mi dzeng bidzi	syn_0009	embedded_in_longer_row
+aug_02208	MERCI_PHRASE	akiba, be dzeng bidzi	syn_0010	embedded_in_longer_row
+aug_02209	MERCI_PHRASE	akiba, ma dzeng nten	syn_0016	embedded_in_longer_row
+aug_02210	MERCI_PHRASE	akiba, wa dzeng nten	syn_0017	embedded_in_longer_row
+aug_02211	MERCI_PHRASE	akiba, a dzeng nten	a_0290	embedded_in_longer_row
+aug_02212	MERCI_PHRASE	akiba, bi dzeng nten	syn_0018	embedded_in_longer_row
+aug_02213	MERCI_PHRASE	akiba, mi dzeng nten	syn_0019	embedded_in_longer_row
+aug_02214	MERCI_PHRASE	akiba, be dzeng nten	syn_0020	embedded_in_longer_row
+aug_02220	MERCI_PHRASE	akiba, be dzeng mfekh	syn_0026	embedded_in_longer_row
+aug_02224	MERCI_PHRASE	akiba, be dzeng abak	syn_0036	embedded_in_longer_row
+aug_02229	MERCI_PHRASE	akiba, be dzeng ebeign	syn_0041	embedded_in_longer_row
+aug_02235	MERCI_PHRASE	akiba, be dzeng étile	syn_0047	embedded_in_longer_row
+aug_02241	MERCI_PHRASE	akiba, be dzeng wune	syn_0053	embedded_in_longer_row
+aug_02247	MERCI_PHRASE	akiba, be dzeng a nda	syn_0059	embedded_in_longer_row
+aug_02253	MERCI_PHRASE	akiba, be dzeng skôs	aug_00093	embedded_in_longer_row
+aug_02259	MERCI_PHRASE	akiba, be dzeng efêgna	aug_00099	embedded_in_longer_row
+aug_02265	MERCI_PHRASE	akiba, be dzeng ndjas	aug_00105	embedded_in_longer_row
+aug_02271	MERCI_PHRASE	akiba, be dzeng nten éti	aug_00111	embedded_in_longer_row
+aug_02277	MERCI_PHRASE	akiba, be dzeng efime bi nten	aug_00117	embedded_in_longer_row
+aug_02283	MERCI_PHRASE	akiba, be dzeng efime bi kang	aug_00123	embedded_in_longer_row
+aug_02295	MERCI_PHRASE	akiba, be dzeng mono	syn_0015	embedded_in_longer_row
+aug_02301	MERCI_PHRASE	akiba, be dzeng sikôlô	syn_0032	embedded_in_longer_row
+aug_02305	MERCI_PHRASE	akiba, bi bele bidzi	syn_0063	embedded_in_longer_row
+aug_02314	MERCI_PHRASE	akiba, bi bele mfekh	syn_0076	embedded_in_longer_row
+aug_02320	MERCI_PHRASE	akiba, bi bele abak	syn_0087	embedded_in_longer_row
+aug_02326	MERCI_PHRASE	akiba, bi bele ebeign	syn_0093	embedded_in_longer_row
+aug_02332	MERCI_PHRASE	akiba, bi bele étile	syn_0099	embedded_in_longer_row
+aug_02338	MERCI_PHRASE	akiba, bi bele wune	syn_0105	embedded_in_longer_row
+aug_02344	MERCI_PHRASE	akiba, bi bele a nda	syn_0111	embedded_in_longer_row
+aug_02347	MERCI_PHRASE	akiba, ma bele skôs	aug_00130	embedded_in_longer_row
+aug_02348	MERCI_PHRASE	akiba, wa bele skôs	aug_00131	embedded_in_longer_row
+aug_02349	MERCI_PHRASE	akiba, a bele skôs	aug_00132	embedded_in_longer_row
+aug_02350	MERCI_PHRASE	akiba, bi bele skôs	aug_00133	embedded_in_longer_row
+aug_02351	MERCI_PHRASE	akiba, mi bele skôs	aug_00134	embedded_in_longer_row
+aug_02352	MERCI_PHRASE	akiba, be bele skôs	aug_00135	embedded_in_longer_row
+aug_02356	MERCI_PHRASE	akiba, bi bele efêgna	aug_00139	embedded_in_longer_row
+aug_02362	MERCI_PHRASE	akiba, bi bele ndjas	aug_00145	embedded_in_longer_row
+aug_02367	MERCI_PHRASE	akiba, bi bele nten éti	aug_00150	embedded_in_longer_row
+aug_02373	MERCI_PHRASE	akiba, bi bele efime bi nten	aug_00156	embedded_in_longer_row
+aug_02379	MERCI_PHRASE	akiba, bi bele efime bi kang	aug_00162	embedded_in_longer_row
+aug_02390	MERCI_PHRASE	akiba, bi bele mono	syn_0069	embedded_in_longer_row
+aug_02397	MERCI_PHRASE	akiba, mi kus bidzi	syn_0118	embedded_in_longer_row
+aug_02399	MERCI_PHRASE	akiba, ma kus nten	syn_0120	embedded_in_longer_row
+aug_02400	MERCI_PHRASE	akiba, wa kus nten	syn_0121	embedded_in_longer_row
+aug_02401	MERCI_PHRASE	akiba, a kus nten	syn_0122	embedded_in_longer_row
+aug_02402	MERCI_PHRASE	akiba, bi kus nten	syn_0123	embedded_in_longer_row
+aug_02403	MERCI_PHRASE	akiba, mi kus nten	syn_0124	embedded_in_longer_row
+aug_02404	MERCI_PHRASE	akiba, be kus nten	syn_0125	embedded_in_longer_row
+aug_02409	MERCI_PHRASE	akiba, mi kus mfekh	syn_0130	embedded_in_longer_row
+aug_02415	MERCI_PHRASE	akiba, mi kus abak	syn_0136	embedded_in_longer_row
+aug_02421	MERCI_PHRASE	akiba, mi kus ebeign	syn_0142	embedded_in_longer_row
+aug_02427	MERCI_PHRASE	akiba, mi kus étile	syn_0148	embedded_in_longer_row
+aug_02433	MERCI_PHRASE	akiba, mi kus wune	syn_0154	embedded_in_longer_row
+aug_02439	MERCI_PHRASE	akiba, mi kus a nda	syn_0160	embedded_in_longer_row
+aug_02445	MERCI_PHRASE	akiba, mi kus skôs	aug_00175	embedded_in_longer_row
+aug_02451	MERCI_PHRASE	akiba, mi kus efêgna	aug_00181	embedded_in_longer_row
+aug_02453	MERCI_PHRASE	akiba, ma kus ndjas	aug_00183	embedded_in_longer_row
+aug_02454	MERCI_PHRASE	akiba, wa kus ndjas	aug_00184	embedded_in_longer_row
+aug_02455	MERCI_PHRASE	akiba, a kus ndjas	aug_00185	embedded_in_longer_row
+aug_02456	MERCI_PHRASE	akiba, bi kus ndjas	aug_00186	embedded_in_longer_row
+aug_02457	MERCI_PHRASE	akiba, mi kus ndjas	aug_00187	embedded_in_longer_row
+aug_02458	MERCI_PHRASE	akiba, be kus ndjas	aug_00188	embedded_in_longer_row
+aug_02463	MERCI_PHRASE	akiba, mi kus nten éti	aug_00193	embedded_in_longer_row
+aug_02469	MERCI_PHRASE	akiba, mi kus efime bi nten	aug_00199	embedded_in_longer_row
+aug_02475	MERCI_PHRASE	akiba, mi kus efime bi kang	aug_00205	embedded_in_longer_row
+aug_02483	MERCI_PHRASE	akiba, ma kuan bidzi	syn_0162	embedded_in_longer_row
+aug_02484	MERCI_PHRASE	akiba, wa kuan bidzi	syn_0163	embedded_in_longer_row
+aug_02485	MERCI_PHRASE	akiba, a kuan bidzi	syn_0164	embedded_in_longer_row
+aug_02486	MERCI_PHRASE	akiba, bi kuan bidzi	syn_0165	embedded_in_longer_row
+aug_02487	MERCI_PHRASE	akiba, mi kuan bidzi	syn_0166	embedded_in_longer_row
+aug_02488	MERCI_PHRASE	akiba, be kuan bidzi	syn_0167	embedded_in_longer_row
+aug_02490	MERCI_PHRASE	akiba, wa kuan nten	syn_0169	embedded_in_longer_row
+aug_02496	MERCI_PHRASE	akiba, wa kuan mfekh	syn_0175	embedded_in_longer_row
+aug_02502	MERCI_PHRASE	akiba, wa kuan abak	syn_0181	embedded_in_longer_row
+aug_02508	MERCI_PHRASE	akiba, wa kuan ebeign	syn_0187	embedded_in_longer_row
+aug_02514	MERCI_PHRASE	akiba, wa kuan étile	syn_0193	embedded_in_longer_row
+aug_02520	MERCI_PHRASE	akiba, wa kuan wune	syn_0199	embedded_in_longer_row
+aug_02526	MERCI_PHRASE	akiba, wa kuan a nda	syn_0205	embedded_in_longer_row
+aug_02532	MERCI_PHRASE	akiba, wa kuan skôs	aug_00214	embedded_in_longer_row
+aug_02538	MERCI_PHRASE	akiba, wa kuan efêgna	aug_00220	embedded_in_longer_row
+aug_02544	MERCI_PHRASE	akiba, wa kuan ndjas	aug_00226	embedded_in_longer_row
+aug_02550	MERCI_PHRASE	akiba, wa kuan nten éti	aug_00232	embedded_in_longer_row
+aug_02556	MERCI_PHRASE	akiba, wa kuan efime bi nten	aug_00238	embedded_in_longer_row
+aug_02562	MERCI_PHRASE	akiba, wa kuan efime bi kang	aug_00244	embedded_in_longer_row
+aug_02726	OUI_PHRASE	owe, wa bele mono ?	a_0288	embedded_in_longer_row
+aug_02745	OUI_PHRASE	owe, wa dzo	aug_00006	embedded_in_longer_row
+aug_02828	OUI_PHRASE	yaa, mi nyum	ext_0107	embedded_in_longer_row
+aug_02850	OUI_PHRASE	yaa, a bôm	a_0372	embedded_in_longer_row
+aug_02860	OUI_PHRASE	yaa, ma wôkh	aug_00049	embedded_in_longer_row
+aug_02886	OUI_PHRASE	yaa, a yame	aug_00060	embedded_in_longer_row
+aug_02912	OUI_PHRASE	yaa, mi bin	ext_0077	embedded_in_longer_row
+aug_02935	OUI_PHRASE	owe, bi dzoghe	ext_0088	embedded_in_longer_row
+aug_02963	OUI_PHRASE	owe, wa lere	a_0485	embedded_in_longer_row
+aug_02996	OUI_PHRASE	yaa, mi nene	ext_0162	embedded_in_longer_row
+aug_03039	OUI_PHRASE	owe, be som	ext_0178	embedded_in_longer_row
+aug_03055	OUI_PHRASE	owe, bi soman	ext_0179	embedded_in_longer_row
+aug_03099	OUI_PHRASE	owe, be tele	ext_0202	embedded_in_longer_row
+aug_03134	OUI_PHRASE	yaa, mi vang	ext_0219	embedded_in_longer_row
+aug_03140	OUI_PHRASE	yaa, mi vakh	ext_0222	embedded_in_longer_row
+aug_03156	OUI_PHRASE	yaa, a vèn	a_0429	embedded_in_longer_row
+aug_03180	OUI_PHRASE	yaa, bi wène	ext_0251	embedded_in_longer_row
+aug_03187	OUI_PHRASE	owe, mi wele	ext_0255	embedded_in_longer_row
+aug_03296	OUI_PHRASE	yaa, be segn	ext_0060	embedded_in_longer_row
+aug_03308	OUI_PHRASE	yaa, be avegh	ext_0066	embedded_in_longer_row
+aug_03343	OUI_PHRASE	owe, mi akom	aug_00086	embedded_in_longer_row
+aug_03369	OUI_PHRASE	owe, ma dzeng bidzi	syn_0005	embedded_in_longer_row
+aug_03370	OUI_PHRASE	yaa, wa dzeng bidzi	syn_0006	embedded_in_longer_row
+aug_03371	OUI_PHRASE	owe, a dzeng bidzi	syn_0007	embedded_in_longer_row
+aug_03372	OUI_PHRASE	yaa, bi dzeng bidzi	syn_0008	embedded_in_longer_row
+aug_03373	OUI_PHRASE	owe, mi dzeng bidzi	syn_0009	embedded_in_longer_row
+aug_03374	OUI_PHRASE	yaa, be dzeng bidzi	syn_0010	embedded_in_longer_row
+aug_03375	OUI_PHRASE	owe, ma dzeng nten	syn_0016	embedded_in_longer_row
+aug_03376	OUI_PHRASE	yaa, wa dzeng nten	syn_0017	embedded_in_longer_row
+aug_03377	OUI_PHRASE	owe, a dzeng nten	a_0290	embedded_in_longer_row
+aug_03378	OUI_PHRASE	yaa, bi dzeng nten	syn_0018	embedded_in_longer_row
+aug_03379	OUI_PHRASE	owe, mi dzeng nten	syn_0019	embedded_in_longer_row
+aug_03380	OUI_PHRASE	yaa, be dzeng nten	syn_0020	embedded_in_longer_row
+aug_03386	OUI_PHRASE	yaa, be dzeng mfekh	syn_0026	embedded_in_longer_row
+aug_03390	OUI_PHRASE	owe, be dzeng abak	syn_0036	embedded_in_longer_row
+aug_03395	OUI_PHRASE	owe, be dzeng ebeign	syn_0041	embedded_in_longer_row
+aug_03401	OUI_PHRASE	owe, be dzeng étile	syn_0047	embedded_in_longer_row
+aug_03407	OUI_PHRASE	owe, be dzeng wune	syn_0053	embedded_in_longer_row
+aug_03413	OUI_PHRASE	owe, be dzeng a nda	syn_0059	embedded_in_longer_row
+aug_03419	OUI_PHRASE	owe, be dzeng skôs	aug_00093	embedded_in_longer_row
+aug_03425	OUI_PHRASE	owe, be dzeng efêgna	aug_00099	embedded_in_longer_row
+aug_03431	OUI_PHRASE	owe, be dzeng ndjas	aug_00105	embedded_in_longer_row
+aug_03437	OUI_PHRASE	owe, be dzeng nten éti	aug_00111	embedded_in_longer_row
+aug_03443	OUI_PHRASE	owe, be dzeng efime bi nten	aug_00117	embedded_in_longer_row
+aug_03449	OUI_PHRASE	owe, be dzeng efime bi kang	aug_00123	embedded_in_longer_row
+aug_03461	OUI_PHRASE	owe, be dzeng mono	syn_0015	embedded_in_longer_row
+aug_03467	OUI_PHRASE	owe, be dzeng sikôlô	syn_0032	embedded_in_longer_row
+aug_03471	OUI_PHRASE	owe, bi bele bidzi	syn_0063	embedded_in_longer_row
+aug_03480	OUI_PHRASE	owe, bi bele mfekh	syn_0076	embedded_in_longer_row
+aug_03486	OUI_PHRASE	owe, bi bele abak	syn_0087	embedded_in_longer_row
+aug_03492	OUI_PHRASE	owe, bi bele ebeign	syn_0093	embedded_in_longer_row
+aug_03498	OUI_PHRASE	owe, bi bele étile	syn_0099	embedded_in_longer_row
+aug_03504	OUI_PHRASE	owe, bi bele wune	syn_0105	embedded_in_longer_row
+aug_03510	OUI_PHRASE	owe, bi bele a nda	syn_0111	embedded_in_longer_row
+aug_03513	OUI_PHRASE	yaa, ma bele skôs	aug_00130	embedded_in_longer_row
+aug_03514	OUI_PHRASE	owe, wa bele skôs	aug_00131	embedded_in_longer_row
+aug_03515	OUI_PHRASE	yaa, a bele skôs	aug_00132	embedded_in_longer_row
+aug_03516	OUI_PHRASE	owe, bi bele skôs	aug_00133	embedded_in_longer_row
+aug_03517	OUI_PHRASE	yaa, mi bele skôs	aug_00134	embedded_in_longer_row
+aug_03518	OUI_PHRASE	owe, be bele skôs	aug_00135	embedded_in_longer_row
+aug_03522	OUI_PHRASE	owe, bi bele efêgna	aug_00139	embedded_in_longer_row
+aug_03528	OUI_PHRASE	owe, bi bele ndjas	aug_00145	embedded_in_longer_row
+aug_03533	OUI_PHRASE	yaa, bi bele nten éti	aug_00150	embedded_in_longer_row
+aug_03539	OUI_PHRASE	yaa, bi bele efime bi nten	aug_00156	embedded_in_longer_row
+aug_03545	OUI_PHRASE	yaa, bi bele efime bi kang	aug_00162	embedded_in_longer_row
+aug_03556	OUI_PHRASE	owe, bi bele mono	syn_0069	embedded_in_longer_row
+aug_03563	OUI_PHRASE	yaa, mi kus bidzi	syn_0118	embedded_in_longer_row
+aug_03565	OUI_PHRASE	yaa, ma kus nten	syn_0120	embedded_in_longer_row
+aug_03566	OUI_PHRASE	owe, wa kus nten	syn_0121	embedded_in_longer_row
+aug_03567	OUI_PHRASE	yaa, a kus nten	syn_0122	embedded_in_longer_row
+aug_03568	OUI_PHRASE	owe, bi kus nten	syn_0123	embedded_in_longer_row
+aug_03569	OUI_PHRASE	yaa, mi kus nten	syn_0124	embedded_in_longer_row
+aug_03570	OUI_PHRASE	owe, be kus nten	syn_0125	embedded_in_longer_row
+aug_03575	OUI_PHRASE	yaa, mi kus mfekh	syn_0130	embedded_in_longer_row
+aug_03581	OUI_PHRASE	yaa, mi kus abak	syn_0136	embedded_in_longer_row
+aug_03587	OUI_PHRASE	yaa, mi kus ebeign	syn_0142	embedded_in_longer_row
+aug_03593	OUI_PHRASE	yaa, mi kus étile	syn_0148	embedded_in_longer_row
+aug_03599	OUI_PHRASE	yaa, mi kus wune	syn_0154	embedded_in_longer_row
+aug_03605	OUI_PHRASE	yaa, mi kus a nda	syn_0160	embedded_in_longer_row
+aug_03611	OUI_PHRASE	yaa, mi kus skôs	aug_00175	embedded_in_longer_row
+aug_03617	OUI_PHRASE	yaa, mi kus efêgna	aug_00181	embedded_in_longer_row
+aug_03619	OUI_PHRASE	yaa, ma kus ndjas	aug_00183	embedded_in_longer_row
+aug_03620	OUI_PHRASE	owe, wa kus ndjas	aug_00184	embedded_in_longer_row
+aug_03621	OUI_PHRASE	yaa, a kus ndjas	aug_00185	embedded_in_longer_row
+aug_03622	OUI_PHRASE	owe, bi kus ndjas	aug_00186	embedded_in_longer_row
+aug_03623	OUI_PHRASE	yaa, mi kus ndjas	aug_00187	embedded_in_longer_row
+aug_03624	OUI_PHRASE	owe, be kus ndjas	aug_00188	embedded_in_longer_row
+aug_03629	OUI_PHRASE	yaa, mi kus nten éti	aug_00193	embedded_in_longer_row
+aug_03635	OUI_PHRASE	yaa, mi kus efime bi nten	aug_00199	embedded_in_longer_row
+aug_03641	OUI_PHRASE	yaa, mi kus efime bi kang	aug_00205	embedded_in_longer_row
+aug_03649	OUI_PHRASE	yaa, ma kuan bidzi	syn_0162	embedded_in_longer_row
+aug_03650	OUI_PHRASE	owe, wa kuan bidzi	syn_0163	embedded_in_longer_row
+aug_03651	OUI_PHRASE	yaa, a kuan bidzi	syn_0164	embedded_in_longer_row
+aug_03652	OUI_PHRASE	owe, bi kuan bidzi	syn_0165	embedded_in_longer_row
+aug_03653	OUI_PHRASE	yaa, mi kuan bidzi	syn_0166	embedded_in_longer_row
+aug_03654	OUI_PHRASE	owe, be kuan bidzi	syn_0167	embedded_in_longer_row
+aug_03656	OUI_PHRASE	owe, wa kuan nten	syn_0169	embedded_in_longer_row
+aug_03662	OUI_PHRASE	owe, wa kuan mfekh	syn_0175	embedded_in_longer_row
+aug_03668	OUI_PHRASE	owe, wa kuan abak	syn_0181	embedded_in_longer_row
+aug_03674	OUI_PHRASE	owe, wa kuan ebeign	syn_0187	embedded_in_longer_row
+aug_03680	OUI_PHRASE	owe, wa kuan étile	syn_0193	embedded_in_longer_row
+aug_03686	OUI_PHRASE	owe, wa kuan wune	syn_0199	embedded_in_longer_row
+aug_03692	OUI_PHRASE	owe, wa kuan a nda	syn_0205	embedded_in_longer_row
+aug_03698	OUI_PHRASE	owe, wa kuan skôs	aug_00214	embedded_in_longer_row
+aug_03704	OUI_PHRASE	owe, wa kuan efêgna	aug_00220	embedded_in_longer_row
+aug_03710	OUI_PHRASE	owe, wa kuan ndjas	aug_00226	embedded_in_longer_row
+aug_03716	OUI_PHRASE	owe, wa kuan nten éti	aug_00232	embedded_in_longer_row
+aug_03722	OUI_PHRASE	owe, wa kuan efime bi nten	aug_00238	embedded_in_longer_row
+aug_03728	OUI_PHRASE	owe, wa kuan efime bi kang	aug_00244	embedded_in_longer_row
+aug_03892	NON_PHRASE	koko, wa bele mono ?	a_0288	embedded_in_longer_row
+aug_03911	NON_PHRASE	koko, wa dzo	aug_00006	embedded_in_longer_row
+aug_03994	NON_PHRASE	kagha, mi nyum	ext_0107	embedded_in_longer_row
+aug_04016	NON_PHRASE	kagha, a bôm	a_0372	embedded_in_longer_row
+aug_04026	NON_PHRASE	kagha, ma wôkh	aug_00049	embedded_in_longer_row
+aug_04052	NON_PHRASE	kagha, a yame	aug_00060	embedded_in_longer_row
+aug_04078	NON_PHRASE	kagha, mi bin	ext_0077	embedded_in_longer_row
+aug_04101	NON_PHRASE	koko, bi dzoghe	ext_0088	embedded_in_longer_row
+aug_04129	NON_PHRASE	koko, wa lere	a_0485	embedded_in_longer_row
+aug_04162	NON_PHRASE	kagha, mi nene	ext_0162	embedded_in_longer_row
+aug_04205	NON_PHRASE	koko, be som	ext_0178	embedded_in_longer_row
+aug_04221	NON_PHRASE	koko, bi soman	ext_0179	embedded_in_longer_row
+aug_04265	NON_PHRASE	koko, be tele	ext_0202	embedded_in_longer_row
+aug_04300	NON_PHRASE	kagha, mi vang	ext_0219	embedded_in_longer_row
+aug_04306	NON_PHRASE	kagha, mi vakh	ext_0222	embedded_in_longer_row
+aug_04322	NON_PHRASE	kagha, a vèn	a_0429	embedded_in_longer_row
+aug_04346	NON_PHRASE	kagha, bi wène	ext_0251	embedded_in_longer_row
+aug_04353	NON_PHRASE	koko, mi wele	ext_0255	embedded_in_longer_row
+aug_04462	NON_PHRASE	kagha, be segn	ext_0060	embedded_in_longer_row
+aug_04474	NON_PHRASE	kagha, be avegh	ext_0066	embedded_in_longer_row
+aug_04509	NON_PHRASE	koko, mi akom	aug_00086	embedded_in_longer_row
+aug_04535	NON_PHRASE	koko, ma dzeng bidzi	syn_0005	embedded_in_longer_row
+aug_04536	NON_PHRASE	kagha, wa dzeng bidzi	syn_0006	embedded_in_longer_row
+aug_04537	NON_PHRASE	koko, a dzeng bidzi	syn_0007	embedded_in_longer_row
+aug_04538	NON_PHRASE	kagha, bi dzeng bidzi	syn_0008	embedded_in_longer_row
+aug_04539	NON_PHRASE	koko, mi dzeng bidzi	syn_0009	embedded_in_longer_row
+aug_04540	NON_PHRASE	kagha, be dzeng bidzi	syn_0010	embedded_in_longer_row
+aug_04541	NON_PHRASE	koko, ma dzeng nten	syn_0016	embedded_in_longer_row
+aug_04542	NON_PHRASE	kagha, wa dzeng nten	syn_0017	embedded_in_longer_row
+aug_04543	NON_PHRASE	koko, a dzeng nten	a_0290	embedded_in_longer_row
+aug_04544	NON_PHRASE	kagha, bi dzeng nten	syn_0018	embedded_in_longer_row
+aug_04545	NON_PHRASE	koko, mi dzeng nten	syn_0019	embedded_in_longer_row
+aug_04546	NON_PHRASE	kagha, be dzeng nten	syn_0020	embedded_in_longer_row
+aug_04552	NON_PHRASE	kagha, be dzeng mfekh	syn_0026	embedded_in_longer_row
+aug_04556	NON_PHRASE	koko, be dzeng abak	syn_0036	embedded_in_longer_row
+aug_04561	NON_PHRASE	koko, be dzeng ebeign	syn_0041	embedded_in_longer_row
+aug_04567	NON_PHRASE	koko, be dzeng étile	syn_0047	embedded_in_longer_row
+aug_04573	NON_PHRASE	koko, be dzeng wune	syn_0053	embedded_in_longer_row
+aug_04579	NON_PHRASE	koko, be dzeng a nda	syn_0059	embedded_in_longer_row
+aug_04585	NON_PHRASE	koko, be dzeng skôs	aug_00093	embedded_in_longer_row
+aug_04591	NON_PHRASE	koko, be dzeng efêgna	aug_00099	embedded_in_longer_row
+aug_04597	NON_PHRASE	koko, be dzeng ndjas	aug_00105	embedded_in_longer_row
+aug_04603	NON_PHRASE	koko, be dzeng nten éti	aug_00111	embedded_in_longer_row
+aug_04609	NON_PHRASE	koko, be dzeng efime bi nten	aug_00117	embedded_in_longer_row
+aug_04615	NON_PHRASE	koko, be dzeng efime bi kang	aug_00123	embedded_in_longer_row
+aug_04627	NON_PHRASE	koko, be dzeng mono	syn_0015	embedded_in_longer_row
+aug_04633	NON_PHRASE	koko, be dzeng sikôlô	syn_0032	embedded_in_longer_row
+aug_04637	NON_PHRASE	koko, bi bele bidzi	syn_0063	embedded_in_longer_row
+aug_04646	NON_PHRASE	koko, bi bele mfekh	syn_0076	embedded_in_longer_row
+aug_04652	NON_PHRASE	koko, bi bele abak	syn_0087	embedded_in_longer_row
+aug_04658	NON_PHRASE	koko, bi bele ebeign	syn_0093	embedded_in_longer_row
+aug_04664	NON_PHRASE	koko, bi bele étile	syn_0099	embedded_in_longer_row
+aug_04670	NON_PHRASE	koko, bi bele wune	syn_0105	embedded_in_longer_row
+aug_04676	NON_PHRASE	koko, bi bele a nda	syn_0111	embedded_in_longer_row
+aug_04679	NON_PHRASE	kagha, ma bele skôs	aug_00130	embedded_in_longer_row
+aug_04680	NON_PHRASE	koko, wa bele skôs	aug_00131	embedded_in_longer_row
+aug_04681	NON_PHRASE	kagha, a bele skôs	aug_00132	embedded_in_longer_row
+aug_04682	NON_PHRASE	koko, bi bele skôs	aug_00133	embedded_in_longer_row
+aug_04683	NON_PHRASE	kagha, mi bele skôs	aug_00134	embedded_in_longer_row
+aug_04684	NON_PHRASE	koko, be bele skôs	aug_00135	embedded_in_longer_row
+aug_04688	NON_PHRASE	koko, bi bele efêgna	aug_00139	embedded_in_longer_row
+aug_04694	NON_PHRASE	koko, bi bele ndjas	aug_00145	embedded_in_longer_row
+aug_04699	NON_PHRASE	kagha, bi bele nten éti	aug_00150	embedded_in_longer_row
+aug_04705	NON_PHRASE	kagha, bi bele efime bi nten	aug_00156	embedded_in_longer_row
+aug_04711	NON_PHRASE	kagha, bi bele efime bi kang	aug_00162	embedded_in_longer_row
+aug_04722	NON_PHRASE	koko, bi bele mono	syn_0069	embedded_in_longer_row
+aug_04729	NON_PHRASE	kagha, mi kus bidzi	syn_0118	embedded_in_longer_row
+aug_04731	NON_PHRASE	kagha, ma kus nten	syn_0120	embedded_in_longer_row
+aug_04732	NON_PHRASE	koko, wa kus nten	syn_0121	embedded_in_longer_row
+aug_04733	NON_PHRASE	kagha, a kus nten	syn_0122	embedded_in_longer_row
+aug_04734	NON_PHRASE	koko, bi kus nten	syn_0123	embedded_in_longer_row
+aug_04735	NON_PHRASE	kagha, mi kus nten	syn_0124	embedded_in_longer_row
+aug_04736	NON_PHRASE	koko, be kus nten	syn_0125	embedded_in_longer_row
+aug_04741	NON_PHRASE	kagha, mi kus mfekh	syn_0130	embedded_in_longer_row
+aug_04747	NON_PHRASE	kagha, mi kus abak	syn_0136	embedded_in_longer_row
+aug_04753	NON_PHRASE	kagha, mi kus ebeign	syn_0142	embedded_in_longer_row
+aug_04759	NON_PHRASE	kagha, mi kus étile	syn_0148	embedded_in_longer_row
+aug_04765	NON_PHRASE	kagha, mi kus wune	syn_0154	embedded_in_longer_row
+aug_04771	NON_PHRASE	kagha, mi kus a nda	syn_0160	embedded_in_longer_row
+aug_04777	NON_PHRASE	kagha, mi kus skôs	aug_00175	embedded_in_longer_row
+aug_04783	NON_PHRASE	kagha, mi kus efêgna	aug_00181	embedded_in_longer_row
+aug_04785	NON_PHRASE	kagha, ma kus ndjas	aug_00183	embedded_in_longer_row
+aug_04786	NON_PHRASE	koko, wa kus ndjas	aug_00184	embedded_in_longer_row
+aug_04787	NON_PHRASE	kagha, a kus ndjas	aug_00185	embedded_in_longer_row
+aug_04788	NON_PHRASE	koko, bi kus ndjas	aug_00186	embedded_in_longer_row
+aug_04789	NON_PHRASE	kagha, mi kus ndjas	aug_00187	embedded_in_longer_row
+aug_04790	NON_PHRASE	koko, be kus ndjas	aug_00188	embedded_in_longer_row
+aug_04795	NON_PHRASE	kagha, mi kus nten éti	aug_00193	embedded_in_longer_row
+aug_04801	NON_PHRASE	kagha, mi kus efime bi nten	aug_00199	embedded_in_longer_row
+aug_04807	NON_PHRASE	kagha, mi kus efime bi kang	aug_00205	embedded_in_longer_row
+aug_04815	NON_PHRASE	kagha, ma kuan bidzi	syn_0162	embedded_in_longer_row
+aug_04816	NON_PHRASE	koko, wa kuan bidzi	syn_0163	embedded_in_longer_row
+aug_04817	NON_PHRASE	kagha, a kuan bidzi	syn_0164	embedded_in_longer_row
+aug_04818	NON_PHRASE	koko, bi kuan bidzi	syn_0165	embedded_in_longer_row
+aug_04819	NON_PHRASE	kagha, mi kuan bidzi	syn_0166	embedded_in_longer_row
+aug_04820	NON_PHRASE	koko, be kuan bidzi	syn_0167	embedded_in_longer_row
+aug_04822	NON_PHRASE	koko, wa kuan nten	syn_0169	embedded_in_longer_row
+aug_04828	NON_PHRASE	koko, wa kuan mfekh	syn_0175	embedded_in_longer_row
+aug_04834	NON_PHRASE	koko, wa kuan abak	syn_0181	embedded_in_longer_row
+aug_04840	NON_PHRASE	koko, wa kuan ebeign	syn_0187	embedded_in_longer_row
+aug_04846	NON_PHRASE	koko, wa kuan étile	syn_0193	embedded_in_longer_row
+aug_04852	NON_PHRASE	koko, wa kuan wune	syn_0199	embedded_in_longer_row
+aug_04858	NON_PHRASE	koko, wa kuan a nda	syn_0205	embedded_in_longer_row
+aug_04864	NON_PHRASE	koko, wa kuan skôs	aug_00214	embedded_in_longer_row
+aug_04870	NON_PHRASE	koko, wa kuan efêgna	aug_00220	embedded_in_longer_row
+aug_04876	NON_PHRASE	koko, wa kuan ndjas	aug_00226	embedded_in_longer_row
+aug_04882	NON_PHRASE	koko, wa kuan nten éti	aug_00232	embedded_in_longer_row
+aug_04888	NON_PHRASE	koko, wa kuan efime bi nten	aug_00238	embedded_in_longer_row
+aug_04894	NON_PHRASE	koko, wa kuan efime bi kang	aug_00244	embedded_in_longer_row
+aug_04944	QUESTION_OUI	wa bele mono ? owe	a_0288	embedded_in_longer_row
+aug_04945	QUESTION_OUI	wa bele mono ? yaa	a_0288	embedded_in_longer_row
+aug_04956	QUESTION_NON	wa bele mono ? koko	a_0288	embedded_in_longer_row
+aug_04957	QUESTION_NON	wa bele mono ? kagha	a_0288	embedded_in_longer_row
+aug_04966	QUESTION_REPONSE	ye one ma yene ? ma yene wa	a_0255	embedded_in_longer_row
+aug_04968	QUESTION_REPONSE	wa bele mono ? ma bele mono	a_0288	embedded_in_longer_row
+aug_04988	QUESTION_REPONSE_RETOUR	ye one ma yene ? ma yene wa, wa ki ?	a_0255	embedded_in_longer_row
+aug_04990	QUESTION_REPONSE_RETOUR	wa bele mono ? ma bele mono, wa ki ?	a_0288	embedded_in_longer_row
