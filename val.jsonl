@@ -1,500 +1,500 @@
-{"input": "translate Fang to French: mi ke nyong nten", "output": "Vous prendrez un livre."}
-{"input": "translate French to Fang: Est-ce que Nguema dormira ?", "output": "ye Nguema ke dzôgbo ?"}
-{"input": "translate Fang to French: wa kuma kus nten éti", "output": "Tu aurais acheté un cahier."}
-{"input": "translate Fang to French: ye be ne nvorane ?", "output": "Est-ce qu'ils sont fatigués ?"}
-{"input": "translate French to Fang: Tu connaîtras le fang.", "output": "wa ke yeme fang"}
-{"input": "translate French to Fang: Vous avez mangé.", "output": "mi be dzi"}
-{"input": "translate Fang to French: ô tagha kobe", "output": "Ne parle pas."}
-{"input": "translate Fang to French: Mintsa ke ki a nda", "output": "Mintsa ne va pas à la maison."}
-{"input": "translate French to Fang: Mba ne vient pas à la maison.", "output": "Mba zu ki a nda"}
-{"input": "translate French to Fang: Elle a un crayon.", "output": "a bele étile"}
-{"input": "translate French to Fang: Elle est à la maison.", "output": "a ne a nda"}
-{"input": "translate French to Fang: Tu as vendu un livre et un cartable.", "output": "wa be kuan nten ye mfekh"}
-{"input": "translate Fang to French: a kuan mfekh ye nten", "output": "Il vend un cartable et un livre."}
-{"input": "translate Fang to French: ye mi ke nyong efime bi nten ?", "output": "Est-ce que vous prendrez une gomme ?"}
-{"input": "translate Fang to French: ma be yeme fang", "output": "J'ai connu le fang."}
-{"input": "translate Fang to French: mi ne a nda", "output": "Vous êtes à la maison."}
-{"input": "translate Fang to French: mi wôkh ki nzèn", "output": "Vous n'avez pas faim."}
-{"input": "translate French to Fang: Est-ce que j'ai prié ?", "output": "ye ma be yeghlan ?"}
-{"input": "translate Fang to French: ye be ke kuan skôs ?", "output": "Est-ce qu'ils vendront un stylo ?"}
-{"input": "translate French to Fang: Mintsa ne cherche pas de téléphone.", "output": "Mintsa dzeng ki nkor"}
-{"input": "translate French to Fang: Tu aurais cherché un cahier.", "output": "wa kuma dzeng nten éti"}
-{"input": "translate Fang to French: a ñga zu a nda", "output": "Il est venu à la maison (passé éloigné)."}
-{"input": "translate French to Fang: Il est à la maison.", "output": "a ne a nda"}
-{"input": "translate Fang to French: me ne nkoan ?", "output": "Est-ce que je suis malade ?"}
-{"input": "translate Fang to French: ye be nyong nten ?", "output": "Est-ce qu'ils prennent un livre ?"}
-{"input": "translate Fang to French: ma vole ki wa", "output": "Je ne t'aide pas."}
-{"input": "translate French to Fang: Bonjour Ovono, comment ça va ?", "output": "mbolo, ye one Ovono mwague ?"}
-{"input": "translate French to Fang: Ndong aurait demandé.", "output": "Ndong kuma sile"}
-{"input": "translate French to Fang: Nguema a caché une règle.", "output": "Nguema be chèlè ebeign"}
-{"input": "translate Fang to French: Obiang zu sikôlô ?", "output": "Est-ce qu'Obiang vient à l'école ?"}
-{"input": "translate French to Fang: Je garde une éponge.", "output": "ma baghla efime bi kang"}
-{"input": "translate French to Fang: Tu te laves.", "output": "wa woban"}
-{"input": "translate Fang to French: mi wôkh ki nzèn ?", "output": "Est-ce que vous n'avez pas faim ?"}
-{"input": "translate Fang to French: bi be kus nkor ye mfekh", "output": "Nous avons acheté un téléphone et un cartable."}
-{"input": "translate French to Fang: Tu m'as vu.", "output": "wa be yene ma"}
+{"input": "translate French to Fang: Eyang ne cache pas de livre.", "output": "Eyang chèlè ki nten"}
+{"input": "translate Fang to French: ye be be kus efêgna ?", "output": "Est-ce qu'ils ont acheté une ardoise ?"}
+{"input": "translate Fang to French: wa ne kobe", "output": "Tu peux parler."}
+{"input": "translate Fang to French: ye a be buin nkor ?", "output": "Est-ce qu'elle a cassé un téléphone ?"}
+{"input": "translate Fang to French: ma ña baghla efime bi kang", "output": "Je vais garder une éponge."}
+{"input": "translate French to Fang: Tu vas vendre un téléphone.", "output": "wa ña kuan nkor"}
+{"input": "translate Fang to French: be kumu zu a nda ?", "output": "Est-ce qu'ils veulent venir à la maison ?"}
+{"input": "translate Fang to French: bi yeghle fang", "output": "Nous enseignons le fang."}
 {"input": "translate French to Fang: Akouré enseigne le fang.", "output": "Akouré yeghle fang"}
-{"input": "translate French to Fang: J'habite à Bitam.", "output": "ma ntobe Bitam"}
-{"input": "translate Fang to French: bi ke ke a nda", "output": "Nous irons à la maison."}
-{"input": "translate French to Fang: Est-ce que vous voulez dormir ?", "output": "ye mi kumu dzôgbo ?"}
-{"input": "translate Fang to French: be ke yene Mba", "output": "Ils verront Mba."}
-{"input": "translate French to Fang: Tu chercheras un livre et de la nourriture.", "output": "wa ke dzeng nten ye bidzi"}
-{"input": "translate French to Fang: Je ne veux pas acheter un livre.", "output": "ma kumu ki kus nten"}
-{"input": "translate Fang to French: a be sile", "output": "Il a demandé."}
-{"input": "translate Fang to French: mi kuma vole ma", "output": "Vous m'auriez aidé."}
-{"input": "translate Fang to French: Ondo be dzeng nkor", "output": "Ondo a cherché un téléphone."}
-{"input": "translate Fang to French: Ondo be nyong ndjas", "output": "Ondo a pris des ciseaux."}
-{"input": "translate French to Fang: Tu chercheras une règle et un téléphone.", "output": "wa ke dzeng ebeign ye nkor"}
-{"input": "translate French to Fang: Nous allons dormir.", "output": "bi ña dzôgbo"}
-{"input": "translate French to Fang: Ovono est malade.", "output": "Ovono ne nkoan"}
-{"input": "translate Fang to French: mi buin nkor ?", "output": "Est-ce que vous cassez un téléphone ?"}
-{"input": "translate French to Fang: Est-ce que vous avez gardé une règle ?", "output": "ye mi be baghla ebeign ?"}
-{"input": "translate Fang to French: Ndong ña ke a nda", "output": "Ndong va aller à la maison."}
-{"input": "translate Fang to French: wa ña kuan nkor", "output": "Tu vas vendre un téléphone."}
+{"input": "translate Fang to French: a vole ki ma", "output": "Il ne m'aide pas."}
+{"input": "translate Fang to French: mi ne a nda", "output": "Vous êtes à la maison."}
+{"input": "translate Fang to French: me ne mwague", "output": "Je vais bien."}
 {"input": "translate Fang to French: Akouré ne olune", "output": "Akouré est fâché."}
-{"input": "translate Fang to French: mi ke yeme fang", "output": "Vous connaîtrez le fang."}
-{"input": "translate French to Fang: Nous allons écrire.", "output": "bi ña tile"}
-{"input": "translate Fang to French: wa yi zu a nda", "output": "Tu veux venir à la maison."}
-{"input": "translate French to Fang: Nous avons gardé un stylo.", "output": "bi be baghla skôs"}
-{"input": "translate Fang to French: Ovono be dia yeghe fang", "output": "Ovono n'a pas appris le fang."}
-{"input": "translate French to Fang: Est-ce qu'elle vendra une ardoise ?", "output": "a ke kuan efêgna ?"}
-{"input": "translate French to Fang: Est-ce que vous êtes contents ?", "output": "ye mi ne vak ?"}
-{"input": "translate French to Fang: Tu n'as pas vendu de téléphone.", "output": "wa be dia kuan nkor"}
-{"input": "translate Fang to French: bi be kus mfekh ?", "output": "Est-ce que nous avons acheté un cartable ?"}
-{"input": "translate Fang to French: wa ñga dzi", "output": "Tu as mangé (passé éloigné)."}
-{"input": "translate French to Fang: Il travaille.", "output": "a bo ésèn"}
-{"input": "translate French to Fang: Est-ce qu'il n'a pas mal à la tête ?", "output": "a wôkh ki nlô minsim ?"}
-{"input": "translate French to Fang: Qui est-ce qu'ils aideront ?", "output": "be ke vole gni ?"}
-{"input": "translate French to Fang: Vous allez connaître le fang.", "output": "mi ña yeme fang"}
-{"input": "translate Fang to French: wa woban", "output": "Tu te laves."}
-{"input": "translate Fang to French: be be dia zu a nda", "output": "Ils ne sont pas venus à la maison."}
-{"input": "translate Fang to French: bi be dzing wa", "output": "Nous t'avons aimé."}
-{"input": "translate French to Fang: Eyang va bien.", "output": "Eyang ne mwague"}
-{"input": "translate French to Fang: Qui est-ce que j'aimerai ?", "output": "ma ke dzing gni ?"}
-{"input": "translate French to Fang: Nguema est malade.", "output": "Nguema ne nkoan"}
-{"input": "translate Fang to French: Mintsa ke dzing ma", "output": "Mintsa m'aimera."}
-{"input": "translate Fang to French: be kuan dzé ?", "output": "Qu'est-ce qu'ils vendent ?"}
-{"input": "translate Fang to French: ye wa ke baghla nkor ?", "output": "Est-ce que tu garderas un téléphone ?"}
-{"input": "translate French to Fang: Tu vas avoir de la nourriture.", "output": "wa ña bele bidzi"}
-{"input": "translate Fang to French: eyola dzam ene Mba", "output": "Mon nom, c'est Mba."}
-{"input": "translate French to Fang: Est-ce que je veux enseigner le fang ?", "output": "ma kumu yeghle fang ?"}
-{"input": "translate Fang to French: be ña kus nten éti", "output": "Ils vont acheter un cahier."}
-{"input": "translate Fang to French: mi ñga yeghle fang", "output": "Vous avez enseigné le fang (passé éloigné)."}
-{"input": "translate Fang to French: Ella ntobe Bitam", "output": "Ella habite à Bitam."}
+{"input": "translate Fang to French: bi ña tile", "output": "Nous allons écrire."}
+{"input": "translate French to Fang: Je t'aiderai.", "output": "ma ke vole wa"}
+{"input": "translate French to Fang: Nguema m'aimera.", "output": "Nguema ke dzing ma"}
+{"input": "translate French to Fang: Olanda-Eyiba n'aide pas Obiang.", "output": "Olanda-Eyiba vole ki Obiang"}
+{"input": "translate Fang to French: a bele étile", "output": "Elle a un crayon."}
+{"input": "translate French to Fang: Eyang va t'aider.", "output": "Eyang ña vole wa"}
 {"input": "translate Fang to French: a be kobe", "output": "Il a parlé."}
-{"input": "translate Fang to French: Ndong be tile nten", "output": "Ndong a écrit un livre."}
-{"input": "translate French to Fang: Vous viendrez à la maison.", "output": "mi ke zu a nda"}
-{"input": "translate Fang to French: Ondo bôm ki", "output": "Ondo ne raconte pas."}
+{"input": "translate French to Fang: Ils ne veulent pas courir.", "output": "be kumu ki mare"}
+{"input": "translate Fang to French: ye mi be baghla ebeign ?", "output": "Est-ce que vous avez gardé une règle ?"}
+{"input": "translate Fang to French: Ondo be nyong ndjas", "output": "Ondo a pris des ciseaux."}
+{"input": "translate French to Fang: Mintsa m'aimera.", "output": "Mintsa ke dzing ma"}
+{"input": "translate French to Fang: Ndong va aller à la maison.", "output": "Ndong ña ke a nda"}
+{"input": "translate French to Fang: Est-ce qu'ils chercheront un crayon ?", "output": "ye be ke dzeng étile ?"}
+{"input": "translate French to Fang: Il n'aide pas Akouré.", "output": "a vole ki Akouré"}
+{"input": "translate French to Fang: Tu ne t'es pas réveillé.", "output": "wa be dia vé"}
+{"input": "translate Fang to French: mbolo, ye one Mba mwague ?", "output": "Bonjour Mba, comment ça va ?"}
+{"input": "translate Fang to French: ma ntobe Bitam", "output": "J'habite à Bitam."}
+{"input": "translate French to Fang: Vous ne voulez pas venir à la maison.", "output": "mi yi ki zu a nda"}
+{"input": "translate Fang to French: Ella sigh ma", "output": "Ella me hait."}
+{"input": "translate French to Fang: Est-ce qu'il casse un crayon ?", "output": "a buin étile ?"}
+{"input": "translate Fang to French: Ovono ne nkoan", "output": "Ovono est malade."}
+{"input": "translate French to Fang: Est-ce que tu veux manger ?", "output": "ye wa kumu dzi ?"}
+{"input": "translate French to Fang: Bonjour Ovono, comment ça va ?", "output": "mbolo, ye one Ovono mwague ?"}
+{"input": "translate French to Fang: Ils voient Ondo.", "output": "be yene Ondo"}
+{"input": "translate Fang to French: a ne a nda", "output": "Elle est à la maison."}
+{"input": "translate French to Fang: Olanda-Eyiba ne garde pas de règle.", "output": "Olanda-Eyiba baghla ki ebeign"}
+{"input": "translate Fang to French: mi ke nyong nten", "output": "Vous prendrez un livre."}
+{"input": "translate French to Fang: Est-ce que vous cassez un téléphone ?", "output": "mi buin nkor ?"}
+{"input": "translate French to Fang: Tu as eu un cartable et une ardoise.", "output": "wa be bele mfekh ye efêgna"}
+{"input": "translate Fang to French: a kuan skôs ye ebeign", "output": "Il vend un stylo et une règle."}
+{"input": "translate Fang to French: Nguema ke dzing ma", "output": "Nguema m'aimera."}
+{"input": "translate French to Fang: Est-ce qu'ils ne veulent pas apprendre le fang ?", "output": "ye be kumu ki yeghe fang ?"}
+{"input": "translate Fang to French: Mve Essono yi ki tile ?", "output": "Est-ce que Mve Essono ne veut pas écrire ?"}
+{"input": "translate Fang to French: a ñga dzing ma", "output": "Il m'a aimé (passé éloigné)."}
+{"input": "translate Fang to French: ye a dzing wa ?", "output": "Est-ce qu'il t'aime ?"}
+{"input": "translate Fang to French: wa kuma dzeng nten éti", "output": "Tu aurais cherché un cahier."}
+{"input": "translate French to Fang: Je ne cache pas de stylo.", "output": "ma chèlè ki skôs"}
+{"input": "translate French to Fang: Est-ce qu'elle garde une éponge ?", "output": "a baghla efime bi kang ?"}
+{"input": "translate Fang to French: a kuan efêgna", "output": "Elle vend une ardoise."}
+{"input": "translate Fang to French: be kuma sim", "output": "Ils se seraient arrêtés."}
+{"input": "translate Fang to French: bi ke kus skôs", "output": "Nous achèterons un stylo."}
+{"input": "translate Fang to French: Ondo be dzeng nkor", "output": "Ondo a cherché un téléphone."}
+{"input": "translate Fang to French: wa kuma kus nten éti", "output": "Tu aurais acheté un cahier."}
+{"input": "translate French to Fang: Est-ce qu'elle a cassé un téléphone ?", "output": "ye a be buin nkor ?"}
+{"input": "translate French to Fang: Tu m'as vu.", "output": "wa be yene ma"}
+{"input": "translate French to Fang: Obiang aimera Ondo.", "output": "Obiang ke dzing Ondo"}
+{"input": "translate French to Fang: Vous n'avez pas aidé Mintsa.", "output": "mi be dia vole Mintsa"}
+{"input": "translate French to Fang: Est-ce que tu n'as pas mal au ventre ?", "output": "ye wa wôkh ki abum bi tène ?"}
+{"input": "translate French to Fang: Ella me hait.", "output": "Ella sigh ma"}
+{"input": "translate Fang to French: ma be bele étile", "output": "J'ai eu un crayon."}
+{"input": "translate Fang to French: Eyang bo ésèn", "output": "Eyang travaille."}
+{"input": "translate Fang to French: Ondo ne olune ?", "output": "Est-ce qu'Ondo est fâché ?"}
+{"input": "translate Fang to French: a ke kuan efêgna ?", "output": "Est-ce qu'elle vendra une ardoise ?"}
+{"input": "translate Fang to French: bi be kus efime bi kang", "output": "Nous avons acheté une éponge."}
+{"input": "translate French to Fang: Elle m'a aidé.", "output": "a be vole ma"}
+{"input": "translate Fang to French: Obiang zu sikôlô ?", "output": "Est-ce qu'Obiang vient à l'école ?"}
+{"input": "translate Fang to French: be be sigh wa", "output": "Ils t'ont haï."}
+{"input": "translate Fang to French: be ke vole gni ?", "output": "Qui est-ce qu'ils aideront ?"}
+{"input": "translate French to Fang: Il vend un stylo et une règle.", "output": "a kuan skôs ye ebeign"}
+{"input": "translate French to Fang: Tu as mangé (passé éloigné).", "output": "wa ñga dzi"}
+{"input": "translate Fang to French: ye mi kumu dzôgbo ?", "output": "Est-ce que vous voulez dormir ?"}
+{"input": "translate Fang to French: bi be dzing wa", "output": "Nous t'avons aimé."}
+{"input": "translate Fang to French: Mintsa ke dzing ma", "output": "Mintsa m'aimera."}
+{"input": "translate Fang to French: mi wôkh ki nzèn ?", "output": "Est-ce que vous n'avez pas faim ?"}
+{"input": "translate Fang to French: ye wa ke baghla nkor ?", "output": "Est-ce que tu garderas un téléphone ?"}
 {"input": "translate Fang to French: wa be dia vé", "output": "Tu ne t'es pas réveillé."}
-{"input": "translate French to Fang: Tu vas connaître le fang.", "output": "wa ña yeme fang"}
-{"input": "translate Fang to French: ye wa wôkh ki abum bi tène ?", "output": "Est-ce que tu n'as pas mal au ventre ?"}
-{"input": "translate French to Fang: Est-ce qu'ils ont mal ?", "output": "be wôkh tène ?"}
-{"input": "translate Fang to French: Mintsa be dia mane", "output": "Mintsa n'a pas fini."}
+{"input": "translate French to Fang: Qui est-ce que j'aimerai ?", "output": "ma ke dzing gni ?"}
+{"input": "translate Fang to French: ma be sigh Nguema", "output": "J'ai haï Nguema."}
+{"input": "translate French to Fang: Tu enseigneras le fang.", "output": "wa ke yeghle fang"}
+{"input": "translate Fang to French: bi be dia dzeng étile", "output": "Nous n'avons pas cherché de crayon."}
+{"input": "translate Fang to French: a bo ésèn", "output": "Il travaille."}
+{"input": "translate French to Fang: Il ne se lève pas.", "output": "a tebe ki"}
+{"input": "translate Fang to French: be kumu yeghe fang", "output": "Ils veulent apprendre le fang."}
+{"input": "translate Fang to French: bi dzeng efime bi nten ?", "output": "Est-ce que nous cherchons une gomme ?"}
+{"input": "translate Fang to French: wa be ke sikôlô ?", "output": "Est-ce que tu es allé à l'école ?"}
+{"input": "translate Fang to French: Ella kuma sigh wa", "output": "Ella t'aurait haï."}
+{"input": "translate French to Fang: Elle est malade.", "output": "a ne nkoan"}
+{"input": "translate French to Fang: Nous ne t'avons pas aimé.", "output": "bi be dia dzing wa"}
+{"input": "translate Fang to French: Mintsa dzeng ki nkor", "output": "Mintsa ne cherche pas de téléphone."}
+{"input": "translate Fang to French: mi kuma sim", "output": "Vous vous seriez arrêtés."}
+{"input": "translate Fang to French: Mintsa ke ki a nda", "output": "Mintsa ne va pas à la maison."}
+{"input": "translate French to Fang: Je vais me réveiller.", "output": "ma ña vé"}
+{"input": "translate Fang to French: ma be kuan efime bi kang ?", "output": "Est-ce que j'ai vendu une éponge ?"}
+{"input": "translate Fang to French: mi dzôgbo", "output": "Vous dormez."}
+{"input": "translate Fang to French: ma ke vole wa", "output": "Je t'aiderai."}
+{"input": "translate French to Fang: Est-ce qu'ils se sont arrêtés ?", "output": "be be sim ?"}
+{"input": "translate French to Fang: Vous avez enseigné le fang (passé éloigné).", "output": "mi ñga yeghle fang"}
+{"input": "translate Fang to French: a ña ke sikôlô", "output": "Il va aller à l'école."}
+{"input": "translate French to Fang: Est-ce qu'il veut manger ?", "output": "ye a kumu dzi ?"}
+{"input": "translate Fang to French: ma be yeme fang", "output": "J'ai connu le fang."}
+{"input": "translate Fang to French: mi be dzi", "output": "Vous avez mangé."}
+{"input": "translate French to Fang: Ondo a pris des ciseaux.", "output": "Ondo be nyong ndjas"}
+{"input": "translate French to Fang: Je ne veux pas acheter un livre.", "output": "ma kumu ki kus nten"}
+{"input": "translate Fang to French: mi ñga yeghle fang", "output": "Vous avez enseigné le fang (passé éloigné)."}
+{"input": "translate French to Fang: J'ai cherché un téléphone et de la nourriture.", "output": "ma be dzeng nkor ye bidzi"}
+{"input": "translate French to Fang: Où Nguema est-il allé ?", "output": "Nguema be ke vé ?"}
+{"input": "translate Fang to French: Olanda-Eyiba baghla ki ebeign", "output": "Olanda-Eyiba ne garde pas de règle."}
+{"input": "translate Fang to French: ma dzeng ki mbiang", "output": "Je ne cherche pas de médicaments."}
+{"input": "translate French to Fang: Est-ce qu'Ondo est fâché ?", "output": "Ondo ne olune ?"}
+{"input": "translate Fang to French: a vole ki Akouré", "output": "Il n'aide pas Akouré."}
+{"input": "translate French to Fang: Ella habite à Bitam.", "output": "Ella ntobe Bitam"}
+{"input": "translate French to Fang: Tu vas venir à l'école.", "output": "wa ña sô sikôlô"}
+{"input": "translate Fang to French: ma kumu ki kus nten", "output": "Je ne veux pas acheter un livre."}
+{"input": "translate Fang to French: Nguema ne nkoan", "output": "Nguema est malade."}
+{"input": "translate French to Fang: Tu as vendu un livre et un cartable.", "output": "wa be kuan nten ye mfekh"}
+{"input": "translate French to Fang: J'ai eu un crayon.", "output": "ma be bele étile"}
+{"input": "translate Fang to French: mi nyong dzé ?", "output": "Qu'est-ce que vous prenez ?"}
+{"input": "translate French to Fang: J'habite à Bitam.", "output": "ma ntobe Bitam"}
+{"input": "translate Fang to French: bi bo ésèn", "output": "Nous travaillons."}
+{"input": "translate French to Fang: Vous avez mangé.", "output": "mi be dzi"}
+{"input": "translate Fang to French: ma be wôkh abum bi tène ?", "output": "J'ai eu mal au ventre ?"}
+{"input": "translate French to Fang: Est-ce que tu garderas un téléphone ?", "output": "ye wa ke baghla nkor ?"}
+{"input": "translate French to Fang: Est-ce qu'ils ont acheté une ardoise ?", "output": "ye be be kus efêgna ?"}
+{"input": "translate French to Fang: Olanda-Eyiba va garder un stylo.", "output": "Olanda-Eyiba ña baghla skôs"}
+{"input": "translate French to Fang: Ils veulent enseigner le fang.", "output": "be yi yeghle fang"}
+{"input": "translate French to Fang: Est-ce que je cache des ciseaux ?", "output": "ma chèlè ndjas ?"}
+{"input": "translate Fang to French: be ñga ke sikôlô", "output": "Ils sont allés à l'école (passé éloigné)."}
+{"input": "translate Fang to French: ma ña vé", "output": "Je vais me réveiller."}
+{"input": "translate French to Fang: Je vais avoir soif.", "output": "ma ña wôkh évé"}
+{"input": "translate Fang to French: bi be kus mfekh ?", "output": "Est-ce que nous avons acheté un cartable ?"}
+{"input": "translate French to Fang: Nous allons écrire.", "output": "bi ña tile"}
+{"input": "translate French to Fang: Ils n'ont pas aimé Mve Essono.", "output": "be be dia dzing Mve Essono"}
+{"input": "translate French to Fang: Est-ce que Mve Essono ne veut pas écrire ?", "output": "Mve Essono yi ki tile ?"}
+{"input": "translate French to Fang: Je vais bien.", "output": "me ne mwague"}
+{"input": "translate Fang to French: ma kumu yeghle fang ?", "output": "Est-ce que je veux enseigner le fang ?"}
+{"input": "translate French to Fang: Tu auras un téléphone.", "output": "wa ke bele nkor"}
+{"input": "translate French to Fang: Ils vont acheter un téléphone.", "output": "be ña kus nkor"}
+{"input": "translate French to Fang: Est-ce que nous avons acheté un cartable ?", "output": "bi be kus mfekh ?"}
+{"input": "translate French to Fang: Est-ce qu'il t'aime ?", "output": "ye a dzing wa ?"}
+{"input": "translate Fang to French: ye Nguema ke dzôgbo ?", "output": "Est-ce que Nguema dormira ?"}
+{"input": "translate Fang to French: ye a kumu ki dzi ?", "output": "Est-ce qu'il ne veut pas manger ?"}
+{"input": "translate Fang to French: Eyang ne mwague", "output": "Eyang va bien."}
+{"input": "translate Fang to French: wa be dia kuan nkor", "output": "Tu n'as pas vendu de téléphone."}
+{"input": "translate French to Fang: Nguema est malade.", "output": "Nguema ne nkoan"}
+{"input": "translate French to Fang: Ils t'ont haï.", "output": "be be sigh wa"}
+{"input": "translate French to Fang: Qu'est-ce que tu as cuisiné ?", "output": "wa be yame dzé ?"}
+{"input": "translate French to Fang: Qu'est-ce qu'ils vendent ?", "output": "be kuan dzé ?"}
+{"input": "translate Fang to French: Mve Essono be zu sikôlô", "output": "Mve Essono est venu à l'école."}
+{"input": "translate Fang to French: Obiang ke dzing Ondo", "output": "Obiang aimera Ondo."}
+{"input": "translate Fang to French: Ndong ña ke a nda", "output": "Ndong va aller à la maison."}
+{"input": "translate Fang to French: wa be bele mfekh ye efêgna", "output": "Tu as eu un cartable et une ardoise."}
+{"input": "translate Fang to French: bi buin ebeign ?", "output": "Est-ce que nous cassons une règle ?"}
 {"input": "translate Fang to French: Olanda-Eyiba ña baghla skôs", "output": "Olanda-Eyiba va garder un stylo."}
-{"input": "translate French to Fang: J'ai haï Nguema.", "output": "ma be sigh Nguema"}
-{"input": "translate French to Fang: Vous vous seriez arrêtés.", "output": "mi kuma sim"}
-{"input": "translate Fang to French: mi yi ki zu a nda", "output": "Vous ne voulez pas venir à la maison."}
-{"input": "translate French to Fang: Elle a raconté.", "output": "a be bôm"}
+{"input": "translate Fang to French: a kuan mfekh ye nten", "output": "Il vend un cartable et un livre."}
+{"input": "translate Fang to French: mi ke zu a nda", "output": "Vous viendrez à la maison."}
+{"input": "translate Fang to French: a wôkh ki nlô minsim ?", "output": "Est-ce qu'il n'a pas mal à la tête ?"}
+{"input": "translate Fang to French: Eyang ke ke vé ?", "output": "Où ira Eyang ?"}
+{"input": "translate Fang to French: ma kus efêgna", "output": "J'achète une ardoise."}
+{"input": "translate French to Fang: Est-ce qu'il s'arrête ?", "output": "ye a sim ?"}
+{"input": "translate Fang to French: ye ma be yeghlan ?", "output": "Est-ce que j'ai prié ?"}
+{"input": "translate Fang to French: bi ña dzôgbo", "output": "Nous allons dormir."}
+{"input": "translate French to Fang: Qui est-ce qu'ils aideront ?", "output": "be ke vole gni ?"}
+{"input": "translate Fang to French: be yi yeghle fang", "output": "Ils veulent enseigner le fang."}
+{"input": "translate French to Fang: Ils se seraient lavés.", "output": "be kuma woban"}
+{"input": "translate French to Fang: Je vais garder une éponge.", "output": "ma ña baghla efime bi kang"}
+{"input": "translate French to Fang: Ils ne sont pas venus à la maison.", "output": "be be dia zu a nda"}
+{"input": "translate Fang to French: mbolo, ye one Ondo mwague ?", "output": "Bonjour Ondo, comment ça va ?"}
+{"input": "translate French to Fang: Nous n'avons pas haï Mve Essono.", "output": "bi be dia sigh Mve Essono"}
+{"input": "translate Fang to French: Eyang ña vole wa", "output": "Eyang va t'aider."}
+{"input": "translate French to Fang: Nous achèterons un stylo.", "output": "bi ke kus skôs"}
+{"input": "translate French to Fang: Est-ce qu'il n'a pas mal à la tête ?", "output": "a wôkh ki nlô minsim ?"}
+{"input": "translate Fang to French: wa ña bele bidzi", "output": "Tu vas avoir de la nourriture."}
+{"input": "translate Fang to French: Ndong be tile nten", "output": "Ndong a écrit un livre."}
+{"input": "translate Fang to French: ye ma be yeghle fang ?", "output": "Est-ce que j'ai enseigné le fang ?"}
+{"input": "translate French to Fang: Est-ce que je suis malade ?", "output": "me ne nkoan ?"}
+{"input": "translate Fang to French: bi be dia sigh Mve Essono", "output": "Nous n'avons pas haï Mve Essono."}
+{"input": "translate Fang to French: be ke zu", "output": "Ils viendront."}
+{"input": "translate French to Fang: J'ai pris un cahier.", "output": "ma be nyong nten éti"}
+{"input": "translate French to Fang: Vous n'avez pas faim.", "output": "mi wôkh ki nzèn"}
 {"input": "translate French to Fang: Eyang achètera des ciseaux et une règle.", "output": "Eyang ke kus ndjas ye ebeign"}
 {"input": "translate French to Fang: Est-ce que Nguema n'a pas mal au ventre ?", "output": "Nguema wôkh ki abum bi tène ?"}
-{"input": "translate Fang to French: a vole ki Akouré", "output": "Il n'aide pas Akouré."}
-{"input": "translate Fang to French: ma ñga dzeng efêgna", "output": "J'ai cherché une ardoise (passé éloigné)."}
-{"input": "translate Fang to French: a be zu a nda ?", "output": "Est-ce qu'il est venu à la maison ?"}
-{"input": "translate Fang to French: Eyang vole Ella", "output": "Eyang aide Ella."}
-{"input": "translate French to Fang: Nous n'avons pas cherché de crayon.", "output": "bi be dia dzeng étile"}
-{"input": "translate French to Fang: Il ne garde pas de gomme.", "output": "a baghla ki efime bi nten"}
-{"input": "translate Fang to French: bi vole ki Nguema", "output": "Nous n'aidons pas Nguema."}
-{"input": "translate French to Fang: Est-ce que nous cherchons une gomme ?", "output": "bi dzeng efime bi nten ?"}
-{"input": "translate French to Fang: Nous n'avons pas haï Mve Essono.", "output": "bi be dia sigh Mve Essono"}
-{"input": "translate Fang to French: wa ña sô sikôlô", "output": "Tu vas venir à l'école."}
-{"input": "translate French to Fang: Ils t'ont haï.", "output": "be be sigh wa"}
-{"input": "translate Fang to French: mbolo, ye one Mba mwague ?", "output": "Bonjour Mba, comment ça va ?"}
-{"input": "translate Fang to French: bi be kus efime bi kang", "output": "Nous avons acheté une éponge."}
-{"input": "translate French to Fang: Nous n'avons pas eu mal à la tête.", "output": "bi be dia wôkh nlô minsim"}
-{"input": "translate French to Fang: Ils se seraient lavés.", "output": "be kuma woban"}
-{"input": "translate Fang to French: Mve Essono be dia mane", "output": "Mve Essono n'a pas fini."}
-{"input": "translate French to Fang: J'ai gardé une éponge.", "output": "ma be baghla efime bi kang"}
-{"input": "translate French to Fang: Vous avez eu de la nourriture.", "output": "mi be bele bidzi"}
-{"input": "translate French to Fang: Est-ce que j'ai vendu une éponge ?", "output": "ma be kuan efime bi kang ?"}
-{"input": "translate French to Fang: Il finira.", "output": "a ke mane"}
-{"input": "translate Fang to French: be yene Ondo", "output": "Ils voient Ondo."}
-{"input": "translate French to Fang: Ils n'ont pas aimé Mve Essono.", "output": "be be dia dzing Mve Essono"}
-{"input": "translate Fang to French: a kuma yene ma", "output": "Il m'aurait vu."}
-{"input": "translate Fang to French: wa be bele mfekh ye efêgna", "output": "Tu as eu un cartable et une ardoise."}
-{"input": "translate Fang to French: ye Olanda-Eyiba yene wa ?", "output": "Est-ce qu'Olanda-Eyiba te voit ?"}
-{"input": "translate French to Fang: Elle vend une ardoise.", "output": "a kuan efêgna"}
-{"input": "translate French to Fang: J'ai pris un cahier.", "output": "ma be nyong nten éti"}
-{"input": "translate Fang to French: be kuma sim", "output": "Ils se seraient arrêtés."}
-{"input": "translate French to Fang: Est-ce qu'Ondo sait parler fang ?", "output": "Ondo yeme kobe fang ?"}
-{"input": "translate French to Fang: Est-ce qu'ils veulent venir à la maison ?", "output": "be kumu zu a nda ?"}
-{"input": "translate Fang to French: be ke zu", "output": "Ils viendront."}
-{"input": "translate French to Fang: Elle cache une éponge.", "output": "a chèlè efime bi kang"}
-{"input": "translate French to Fang: Olanda-Eyiba est fâché.", "output": "Olanda-Eyiba ne olune"}
-{"input": "translate Fang to French: wa ne kobe", "output": "Tu peux parler."}
-{"input": "translate French to Fang: Il haïra Mintsa.", "output": "a ke sigh Mintsa"}
-{"input": "translate French to Fang: Est-ce que nous cassons une règle ?", "output": "bi buin ebeign ?"}
-{"input": "translate Fang to French: ye a kumu ki dzi ?", "output": "Est-ce qu'il ne veut pas manger ?"}
-{"input": "translate French to Fang: J'ai eu mal au ventre ?", "output": "ma be wôkh abum bi tène ?"}
-{"input": "translate Fang to French: ye wa kumu dzi ?", "output": "Est-ce que tu veux manger ?"}
-{"input": "translate French to Fang: J'aurai une règle.", "output": "ma ke bele ebeign"}
-{"input": "translate Fang to French: ma bele efêgna ye ebeign", "output": "J'ai une ardoise et une règle."}
-{"input": "translate Fang to French: ma be baghla efime bi kang", "output": "J'ai gardé une éponge."}
-{"input": "translate French to Fang: Est-ce qu'ils se sont arrêtés ?", "output": "be be sim ?"}
-{"input": "translate Fang to French: mi ne vak ?", "output": "Est-ce que vous êtes contents ?"}
-{"input": "translate Fang to French: Ovono kus ki ebeign", "output": "Ovono n'achète pas de règle."}
-{"input": "translate Fang to French: a tebe ki", "output": "Il ne se lève pas."}
-{"input": "translate Fang to French: ye wa yi ki yeghe fang ?", "output": "Est-ce que tu ne veux pas apprendre le fang ?"}
-{"input": "translate Fang to French: ma kus efêgna", "output": "J'achète une ardoise."}
-{"input": "translate Fang to French: Ondo ne olune ?", "output": "Est-ce qu'Ondo est fâché ?"}
-{"input": "translate French to Fang: Il ne m'aide pas.", "output": "a vole ki ma"}
-{"input": "translate French to Fang: Tu enseigneras le fang.", "output": "wa ke yeghle fang"}
+{"input": "translate French to Fang: J'ai eu faim.", "output": "ma be wôkh nzèn"}
+{"input": "translate French to Fang: Il m'aurait vu.", "output": "a kuma yene ma"}
+{"input": "translate Fang to French: ye Mve Essono be baghla ndjas ?", "output": "Est-ce que Mve Essono a gardé des ciseaux ?"}
+{"input": "translate Fang to French: ye a kumu dzi ?", "output": "Est-ce qu'il veut manger ?"}
+{"input": "translate French to Fang: Vous dormez.", "output": "mi dzôgbo"}
+{"input": "translate French to Fang: Tu te laves.", "output": "wa woban"}
+{"input": "translate French to Fang: Tu veux venir à la maison.", "output": "wa yi zu a nda"}
+{"input": "translate French to Fang: Est-ce que tu ne veux pas apprendre le fang ?", "output": "ye wa yi ki yeghe fang ?"}
 {"input": "translate Fang to French: be ne olune", "output": "Ils sont fâchés."}
-{"input": "translate French to Fang: J'ai aimé Mintsa.", "output": "ma be dzing Mintsa"}
-{"input": "translate French to Fang: Nous ne parlons pas fang.", "output": "bi kobe ki fang"}
-{"input": "translate French to Fang: Eyang travaille.", "output": "Eyang bo ésèn"}
-{"input": "translate French to Fang: Qu'est-ce que tu as cuisiné ?", "output": "wa be yame dzé ?"}
-{"input": "translate Fang to French: bi be dia dzing wa", "output": "Nous ne t'avons pas aimé."}
-{"input": "translate French to Fang: Vous n'avez pas vendu de règle.", "output": "mi be dia kuan ebeign"}
-{"input": "translate Fang to French: Olanda-Eyiba vole ki Obiang", "output": "Olanda-Eyiba n'aide pas Obiang."}
-{"input": "translate French to Fang: Vous avez vu Nguema.", "output": "mi be yene Nguema"}
-{"input": "translate French to Fang: Est-ce que Mve Essono a gardé des ciseaux ?", "output": "ye Mve Essono be baghla ndjas ?"}
-{"input": "translate French to Fang: Il va avoir soif.", "output": "a ña wôkh évé"}
-{"input": "translate French to Fang: Est-ce qu'elle a cassé un téléphone ?", "output": "ye a be buin nkor ?"}
-{"input": "translate French to Fang: Ella me hait.", "output": "Ella sigh ma"}
-{"input": "translate Fang to French: mi wôkh mesong bi tène", "output": "Vous avez mal aux dents."}
-{"input": "translate Fang to French: Obiang ke dzing Ondo", "output": "Obiang aimera Ondo."}
-{"input": "translate Fang to French: ma ke vole wa", "output": "Je t'aiderai."}
-{"input": "translate French to Fang: Il va aller à l'école.", "output": "a ña ke sikôlô"}
-{"input": "translate Fang to French: Mve Essono yi ki tile ?", "output": "Est-ce que Mve Essono ne veut pas écrire ?"}
-{"input": "translate French to Fang: Olanda-Eyiba ne garde pas de règle.", "output": "Olanda-Eyiba baghla ki ebeign"}
-{"input": "translate French to Fang: Qui est-ce que vous haïssez ?", "output": "mi sigh gni ?"}
-{"input": "translate French to Fang: Vous venez à la maison.", "output": "mi zu a nda"}
-{"input": "translate Fang to French: ye a sim ?", "output": "Est-ce qu'il s'arrête ?"}
-{"input": "translate Fang to French: Mve Essono wôkh ki nlô minsim", "output": "Mve Essono n'a pas mal à la tête."}
-{"input": "translate French to Fang: Elle n'a pas eu mal à la tête.", "output": "a be dia wôkh nlô minsim"}
-{"input": "translate French to Fang: Ils sont fatigués ?", "output": "be ne nvorane ?"}
-{"input": "translate French to Fang: Est-ce qu'il vendra de la nourriture ?", "output": "ye a ke kuan bidzi ?"}
-{"input": "translate French to Fang: Est-ce qu'elle garde une éponge ?", "output": "a baghla efime bi kang ?"}
-{"input": "translate Fang to French: ye Nguema be baghla nten ?", "output": "Est-ce que Nguema a gardé un livre ?"}
-{"input": "translate Fang to French: be ñga ke sikôlô", "output": "Ils sont allés à l'école (passé éloigné)."}
-{"input": "translate French to Fang: Tu n'as pas caché de ciseaux.", "output": "wa be dia chèlè ndjas"}
-{"input": "translate Fang to French: ma kumu ki kus nten", "output": "Je ne veux pas acheter un livre."}
-{"input": "translate Fang to French: Ella ña sigh wa", "output": "Ella va te haïr."}
-{"input": "translate French to Fang: Je vais garder une éponge.", "output": "ma ña baghla efime bi kang"}
-{"input": "translate Fang to French: ma kumu kobe fang", "output": "Je veux parler fang."}
-{"input": "translate Fang to French: be ke kus ndjas", "output": "Ils achèteront des ciseaux."}
-{"input": "translate Fang to French: ma ña vé", "output": "Je vais me réveiller."}
-{"input": "translate French to Fang: Eyang ne cache pas de livre.", "output": "Eyang chèlè ki nten"}
+{"input": "translate Fang to French: Ovono kus ki ebeign", "output": "Ovono n'achète pas de règle."}
+{"input": "translate Fang to French: bi be dia wôkh nlô minsim", "output": "Nous n'avons pas eu mal à la tête."}
 {"input": "translate French to Fang: Nous enseignons le fang.", "output": "bi yeghle fang"}
-{"input": "translate French to Fang: Est-ce qu'il casse un crayon ?", "output": "a buin étile ?"}
-{"input": "translate Fang to French: wa be ke sikôlô ?", "output": "Est-ce que tu es allé à l'école ?"}
-{"input": "translate Fang to French: ma chèlè ndjas ?", "output": "Est-ce que je cache des ciseaux ?"}
-{"input": "translate Fang to French: wa kuma lom nten", "output": "Tu aurais envoyé un livre."}
-{"input": "translate Fang to French: be kumu ki mare", "output": "Ils ne veulent pas courir."}
-{"input": "translate French to Fang: Je vais avoir soif.", "output": "ma ña wôkh évé"}
-{"input": "translate Fang to French: Eyang be vole Olanda-Eyiba", "output": "Eyang a aidé Olanda-Eyiba."}
-{"input": "translate Fang to French: ma be dzeng nkor ye bidzi", "output": "J'ai cherché un téléphone et de la nourriture."}
-{"input": "translate Fang to French: Eyang ke ke vé ?", "output": "Où ira Eyang ?"}
-{"input": "translate French to Fang: Il va avoir mal aux dents.", "output": "a ña wôkh mesong bi tène"}
-{"input": "translate French to Fang: Est-ce qu'Ella gardera une éponge ?", "output": "ye Ella ke baghla efime bi kang ?"}
-{"input": "translate Fang to French: ye be be kus efêgna ?", "output": "Est-ce qu'ils ont acheté une ardoise ?"}
-{"input": "translate Fang to French: Nguema ñga kuan nkor", "output": "Nguema a vendu un téléphone (passé éloigné)."}
-{"input": "translate Fang to French: be yi yeghle fang", "output": "Ils veulent enseigner le fang."}
-{"input": "translate French to Fang: Mve Essono travaille.", "output": "Mve Essono bo ésèn"}
-{"input": "translate French to Fang: Ils vont acheter un téléphone.", "output": "be ña kus nkor"}
-{"input": "translate Fang to French: Ella sigh wa", "output": "Ella te hait."}
-{"input": "translate Fang to French: a kuan skôs ye ebeign", "output": "Il vend un stylo et une règle."}
-{"input": "translate Fang to French: bi lom nten", "output": "Nous envoyons un livre."}
-{"input": "translate Fang to French: bi kuma zu sikôlô", "output": "Nous serions venus à l'école."}
-{"input": "translate Fang to French: wa ña yeghle fang", "output": "Tu vas enseigner le fang."}
-{"input": "translate French to Fang: Est-ce qu'il veut manger ?", "output": "ye a kumu dzi ?"}
-{"input": "translate French to Fang: Elle m'a aidé.", "output": "a be vole ma"}
-{"input": "translate French to Fang: Est-ce que nous voulons manger ?", "output": "ye bi kumu dzi ?"}
-{"input": "translate Fang to French: be ña kus nkor", "output": "Ils vont acheter un téléphone."}
-{"input": "translate French to Fang: J'ai eu un crayon.", "output": "ma be bele étile"}
-{"input": "translate French to Fang: Qui est-ce qu'elle a haï ?", "output": "a be sigh gni ?"}
-{"input": "translate Fang to French: ma dzeng ki mbiang", "output": "Je ne cherche pas de médicaments."}
-{"input": "translate French to Fang: Vous m'aimez.", "output": "mi dzing ma"}
-{"input": "translate French to Fang: Ella t'aurait haï.", "output": "Ella kuma sigh wa"}
-{"input": "translate French to Fang: Nous n'avons pas fini.", "output": "bi be dia mane"}
-{"input": "translate Fang to French: bi zu a nda ?", "output": "Est-ce que nous venons à la maison ?"}
-{"input": "translate Fang to French: mi tebe ki", "output": "Vous ne vous levez pas."}
-{"input": "translate Fang to French: Olanda-Eyiba ntobe Bitam", "output": "Olanda-Eyiba habite à Bitam."}
-{"input": "translate French to Fang: Je ne cache pas de stylo.", "output": "ma chèlè ki skôs"}
-{"input": "translate Fang to French: bi bo ésèn", "output": "Nous travaillons."}
-{"input": "translate Fang to French: ma be wôkh nzèn", "output": "J'ai eu faim."}
-{"input": "translate Fang to French: mi nyong dzé ?", "output": "Qu'est-ce que vous prenez ?"}
-{"input": "translate Fang to French: mi dzôgbo", "output": "Vous dormez."}
-{"input": "translate French to Fang: Ils veulent apprendre le fang.", "output": "be kumu yeghe fang"}
-{"input": "translate French to Fang: Où va Mintsa ?", "output": "Mintsa ke vé ?"}
-{"input": "translate French to Fang: Nous ne voulons pas venir à la maison.", "output": "bi kumu ki zu a nda"}
-{"input": "translate French to Fang: Je suis malade ?", "output": "me ne nkoan ?"}
-{"input": "translate French to Fang: Est-ce qu'ils ne veulent pas apprendre le fang ?", "output": "ye be kumu ki yeghe fang ?"}
-{"input": "translate French to Fang: Je ne t'aide pas.", "output": "ma vole ki wa"}
-{"input": "translate French to Fang: Je n'ai pas caché de cartable.", "output": "ma be dia chèlè mfekh"}
-{"input": "translate French to Fang: Nous voulons acheter un stylo.", "output": "bi kumu kus skôs"}
-{"input": "translate Fang to French: ma yi ki yeghe fang ?", "output": "Est-ce que je ne veux pas apprendre le fang ?"}
-{"input": "translate Fang to French: Nguema ke dzing ma", "output": "Nguema m'aimera."}
-{"input": "translate Fang to French: mi wôkh ki nlô minsim ?", "output": "Est-ce que vous n'avez pas mal à la tête ?"}
-{"input": "translate Fang to French: mi be dia vole Mintsa", "output": "Vous n'avez pas aidé Mintsa."}
-{"input": "translate Fang to French: bi be dia wôkh abum bi tène", "output": "Nous n'avons pas eu mal au ventre."}
-{"input": "translate Fang to French: bi sigh Nguema", "output": "Nous haïssons Nguema."}
-{"input": "translate French to Fang: Vous n'avez pas eu mal.", "output": "mi be dia wôkh tène"}
-{"input": "translate Fang to French: mi wôkh nlô minsim", "output": "Vous avez mal à la tête."}
-{"input": "translate Fang to French: ye be ke dzeng étile ?", "output": "Est-ce qu'ils chercheront un crayon ?"}
-{"input": "translate Fang to French: mbolo, ye one Ondo mwague ?", "output": "Bonjour Ondo, comment ça va ?"}
-{"input": "translate Fang to French: Mve Essono be zu sikôlô", "output": "Mve Essono est venu à l'école."}
-{"input": "translate French to Fang: Je vais bien.", "output": "me ne mwague"}
-{"input": "translate Fang to French: Mintsa ña wôkh tène", "output": "Mintsa va avoir mal."}
-{"input": "translate French to Fang: Est-ce qu'il t'aime ?", "output": "ye a dzing wa ?"}
-{"input": "translate French to Fang: Elle est malade.", "output": "a ne nkoan"}
-{"input": "translate Fang to French: ye ma be yeghle fang ?", "output": "Est-ce que j'ai enseigné le fang ?"}
+{"input": "translate French to Fang: Ndong aurait demandé.", "output": "Ndong kuma sile"}
+{"input": "translate French to Fang: Est-ce que je ne veux pas apprendre le fang ?", "output": "ma yi ki yeghe fang ?"}
+{"input": "translate French to Fang: Il a demandé.", "output": "a be sile"}
+{"input": "translate French to Fang: J'ai eu mal au ventre ?", "output": "ma be wôkh abum bi tène ?"}
+{"input": "translate Fang to French: Mintsa be dia mane", "output": "Mintsa n'a pas fini."}
+{"input": "translate French to Fang: Tu n'as pas caché de ciseaux.", "output": "wa be dia chèlè ndjas"}
 {"input": "translate Fang to French: Nguema be ke vé ?", "output": "Où Nguema est-il allé ?"}
-{"input": "translate French to Fang: Ils auraient acheté une ardoise.", "output": "be kuma kus efêgna"}
-{"input": "translate Fang to French: a ñga dzing ma", "output": "Il m'a aimé (passé éloigné)."}
-{"input": "translate French to Fang: Nous achèterons un stylo.", "output": "bi ke kus skôs"}
-{"input": "translate French to Fang: Tu auras un téléphone.", "output": "wa ke bele nkor"}
-{"input": "translate French to Fang: Eyang va t'aider.", "output": "Eyang ña vole wa"}
-{"input": "translate Fang to French: be ña yene wa", "output": "Ils vont te voir."}
-{"input": "translate French to Fang: Ils vont garder un cahier.", "output": "be ña baghla nten éti"}
-{"input": "translate French to Fang: Est-ce que vous avez envoyé des médicaments ?", "output": "ye mi be lom mbiang ?"}
-{"input": "translate Fang to French: Ovono kuan ebeign ye nten", "output": "Ovono vend une règle et un livre."}
-{"input": "translate French to Fang: Nous allons t'aimer.", "output": "bi ña dzing wa"}
-{"input": "translate French to Fang: Il va dire.", "output": "a ña dzo"}
-{"input": "translate French to Fang: Qui est-ce que nous aimerons ?", "output": "bi ke dzing gni ?"}
-{"input": "translate Fang to French: wa yeme ki fang", "output": "Tu ne connais pas le fang."}
-{"input": "translate French to Fang: Ondo a pris des ciseaux.", "output": "Ondo be nyong ndjas"}
-{"input": "translate Fang to French: be ña wôkh tène", "output": "Ils vont avoir mal."}
-{"input": "translate French to Fang: Est-ce que tu caches une éponge ?", "output": "wa chèlè efime bi kang ?"}
-{"input": "translate French to Fang: Nous n'avons pas pris de cartable.", "output": "bi be dia nyong mfekh"}
-{"input": "translate French to Fang: Est-ce que vous aurez un livre ?", "output": "ye mi ke bele nten ?"}
-{"input": "translate Fang to French: bi be dia zu a nda", "output": "Nous ne sommes pas venus à la maison."}
-{"input": "translate French to Fang: Est-ce qu'ils cassent une ardoise ?", "output": "be buin efêgna ?"}
-{"input": "translate French to Fang: Bonjour Mba, comment ça va ?", "output": "mbolo, ye one Mba mwague ?"}
-{"input": "translate French to Fang: Est-ce que je n'ai pas eu mal ?", "output": "ye ma be dia wôkh tène ?"}
-{"input": "translate French to Fang: Tu ne veux pas courir.", "output": "wa kumu ki mare"}
-{"input": "translate French to Fang: Ils n'ont pas raconté.", "output": "be be dia bôm"}
-{"input": "translate Fang to French: a sigh ki Eyang", "output": "Il ne hait pas Eyang."}
-{"input": "translate French to Fang: Ella habite à Bitam.", "output": "Ella ntobe Bitam"}
-{"input": "translate French to Fang: Il ne m'a pas vu.", "output": "a be dia yene ma"}
-{"input": "translate French to Fang: Tu travailles.", "output": "wa bo ésèn"}
-{"input": "translate Fang to French: wa be kus étile ye ebeign", "output": "Tu as acheté un crayon et une règle."}
-{"input": "translate French to Fang: Où êtes-vous allés ?", "output": "mi be ke vé ?"}
-{"input": "translate Fang to French: Ondo be dia wôkh tène", "output": "Ondo n'a pas eu mal."}
-{"input": "translate Fang to French: be ke bôm ?", "output": "Est-ce qu'ils raconteront ?"}
-{"input": "translate French to Fang: Je chercherai un livre et une règle.", "output": "ma ke dzeng nten ye ebeign"}
-{"input": "translate French to Fang: Nous t'aimerons.", "output": "bi ke dzing wa"}
-{"input": "translate French to Fang: Ils ne me haïssent pas.", "output": "be sigh ki ma"}
-{"input": "translate Fang to French: Olanda-Eyiba ne vak", "output": "Olanda-Eyiba est content."}
-{"input": "translate Fang to French: ma be dia dzeng medzim", "output": "Je n'ai pas cherché d'eau."}
-{"input": "translate French to Fang: Tu vas vendre une ardoise.", "output": "wa ña kuan efêgna"}
-{"input": "translate French to Fang: Est-ce qu'elle garde un cahier ?", "output": "ye a baghla nten éti ?"}
-{"input": "translate French to Fang: J'aime Ondo.", "output": "ma dzing Ondo"}
-{"input": "translate French to Fang: Qui est-ce que nous haïssons ?", "output": "bi sigh gni ?"}
-{"input": "translate Fang to French: a be dzo", "output": "Il a dit."}
-{"input": "translate Fang to French: a vole wa ?", "output": "Est-ce qu'il t'aide ?"}
-{"input": "translate Fang to French: ye wa yi ki ke sikôlô ?", "output": "Est-ce que tu ne veux pas aller à l'école ?"}
-{"input": "translate French to Fang: Ils n'ont pas de livre de mathématiques.", "output": "be bele ki nten a yeghle metang"}
-{"input": "translate Fang to French: ye mi kumu dzôgbo ?", "output": "Est-ce que vous voulez dormir ?"}
-{"input": "translate Fang to French: ma kuma ke a nda", "output": "Je serais allé à la maison."}
-{"input": "translate French to Fang: Elle cassera une ardoise.", "output": "a ke buin efêgna"}
-{"input": "translate Fang to French: ma be zu sikôlô", "output": "Je suis venu à l'école."}
-{"input": "translate French to Fang: Est-ce que tu as soif ?", "output": "ye wa wôkh évé ?"}
-{"input": "translate French to Fang: Qui est-ce que tu aimeras ?", "output": "wa ke dzing gni ?"}
-{"input": "translate French to Fang: Est-ce que tu ne sais pas courir ?", "output": "wa yeme ki mare ?"}
-{"input": "translate French to Fang: Obiang dort.", "output": "Obiang dzôgbo"}
-{"input": "translate Fang to French: wa kumu ki yeghle fang ?", "output": "Est-ce que tu ne veux pas enseigner le fang ?"}
-{"input": "translate Fang to French: a kumu ki kus nten", "output": "Il ne veut pas acheter un livre."}
-{"input": "translate French to Fang: Elle peut venir.", "output": "a ne zu"}
-{"input": "translate Fang to French: ye wa ke kuan nten ?", "output": "Est-ce que tu vendras un livre ?"}
-{"input": "translate Fang to French: be ke niè ndjas ?", "output": "Est-ce qu'ils garderont des ciseaux ?"}
-{"input": "translate Fang to French: bi kuma dzeng mbiang", "output": "Nous aurions cherché des médicaments."}
-{"input": "translate French to Fang: Ils ont prié.", "output": "be be yeghlan"}
-{"input": "translate French to Fang: Olanda-Eyiba a pris une éponge.", "output": "Olanda-Eyiba be nyong efime bi kang"}
-{"input": "translate Fang to French: bi ke sum ?", "output": "Est-ce que nous commencerons ?"}
-{"input": "translate Fang to French: a be baghla mfekh", "output": "Il a gardé un cartable."}
-{"input": "translate French to Fang: Il a acheté un crayon et un téléphone.", "output": "a be kus étile ye nkor"}
-{"input": "translate French to Fang: Je n'ai pas caché de crayon.", "output": "ma be dia chèlè étile"}
-{"input": "translate Fang to French: wa be dia vole Mve Essono", "output": "Tu n'as pas aidé Mve Essono."}
-{"input": "translate French to Fang: Qu'est-ce qu'il achète ?", "output": "a kus dzé ?"}
-{"input": "translate Fang to French: wa ne mwague ?", "output": "Est-ce que tu vas bien ?"}
-{"input": "translate Fang to French: bi wôkh ki abum bi tène", "output": "Nous n'avons pas mal au ventre."}
-{"input": "translate French to Fang: Bonjour Obiang, comment ça va ?", "output": "mbolo, ye one Obiang mwague ?"}
-{"input": "translate French to Fang: Olanda-Eyiba n'aide pas Obiang.", "output": "Olanda-Eyiba vole ki Obiang"}
-{"input": "translate French to Fang: Je vais apprendre le fang.", "output": "ma ña yeghe fang"}
-{"input": "translate Fang to French: Eyang ke nyong nten", "output": "Eyang prendra un livre."}
-{"input": "translate Fang to French: ye wa yi yame bidzi ?", "output": "Est-ce que tu veux cuisiner de la nourriture ?"}
-{"input": "translate Fang to French: a kuma sum", "output": "Il aurait commencé."}
-{"input": "translate Fang to French: ma chèlè ki nten éti", "output": "Je ne cache pas de cahier."}
-{"input": "translate Fang to French: a ke kus nten", "output": "Il achètera un livre."}
-{"input": "translate Fang to French: be ña chèlè étile", "output": "Ils vont cacher un crayon."}
-{"input": "translate French to Fang: Akouré va avoir un livre de mathématiques.", "output": "Akouré ña bele nten a yeghle metang"}
-{"input": "translate French to Fang: J'aurais dit.", "output": "ma kuma dzo"}
-{"input": "translate Fang to French: mi sigh ma", "output": "Vous me haïssez."}
-{"input": "translate French to Fang: Où irai-je ?", "output": "ma ke ke vé ?"}
-{"input": "translate French to Fang: Je t'aiderai.", "output": "ma ke vole wa"}
-{"input": "translate French to Fang: Est-ce qu'elle a eu soif ?", "output": "a be wôkh évé ?"}
-{"input": "translate Fang to French: mbolo, ye one Mintsa mwague ?", "output": "Bonjour Mintsa, comment ça va ?"}
-{"input": "translate French to Fang: Il viendra.", "output": "a ke zu"}
-{"input": "translate French to Fang: Est-ce qu'ils n'ont pas eu mal à la tête ?", "output": "be be dia wôkh nlô minsim ?"}
-{"input": "translate French to Fang: Mba aurait eu mal à la tête.", "output": "Mba kuma wôkh nlô minsim"}
-{"input": "translate Fang to French: mi kuma sim", "output": "Vous vous seriez arrêtés."}
-{"input": "translate Fang to French: Mba ke kuan bidzi ye skôs", "output": "Mba vendra de la nourriture et un stylo."}
-{"input": "translate French to Fang: Vous pouvez enseigner.", "output": "mi ne yeghle"}
-{"input": "translate Fang to French: wa be yene Obiang", "output": "Tu as vu Obiang."}
-{"input": "translate Fang to French: mi zu a nda", "output": "Vous venez à la maison."}
-{"input": "translate French to Fang: Il me verra.", "output": "a ke yene ma"}
-{"input": "translate French to Fang: Vous n'aimez pas Obiang.", "output": "mi dzing ki Obiang"}
-{"input": "translate Fang to French: be ñga sigh wa", "output": "Ils t'ont haï (passé éloigné)."}
-{"input": "translate French to Fang: Elle s'arrêtera.", "output": "a ke sim"}
-{"input": "translate Fang to French: bi ke dzeng nkor ye ndjas", "output": "Nous chercherons un téléphone et des ciseaux."}
-{"input": "translate Fang to French: a kuma wéghan", "output": "Il se serait reposé."}
-{"input": "translate French to Fang: Que veux-tu ?", "output": "wa yi dzé ?"}
-{"input": "translate French to Fang: Qu'est-ce que j'écrirai ?", "output": "ma ke tile dzé ?"}
-{"input": "translate Fang to French: be kumu yame bidzi", "output": "Ils veulent cuisiner de la nourriture."}
-{"input": "translate French to Fang: Ondo a eu mal au ventre.", "output": "Ondo be wôkh abum bi tène"}
-{"input": "translate French to Fang: Je t'ai aidé.", "output": "ma be vole wa"}
-{"input": "translate French to Fang: J'ai vendu un cartable et un livre.", "output": "ma be kuan mfekh ye nten"}
-{"input": "translate Fang to French: be dzeng ki mbiang", "output": "Ils ne cherchent pas de médicaments."}
-{"input": "translate French to Fang: Est-ce que tu vas à la maison ?", "output": "ye wa ke a nda ?"}
-{"input": "translate Fang to French: bi wôkh ki mesong bi tène ?", "output": "Est-ce que nous n'avons pas mal aux dents ?"}
-{"input": "translate French to Fang: Ondo aurait connu le fang.", "output": "Ondo kuma yeme fang"}
-{"input": "translate Fang to French: mi ne yeghle", "output": "Vous pouvez enseigner."}
-{"input": "translate Fang to French: a yeme kobe fang", "output": "Il sait parler fang."}
-{"input": "translate Fang to French: mi ña zu a nda", "output": "Vous allez venir à la maison."}
-{"input": "translate Fang to French: bi ñga baghla ebeign", "output": "Nous avons gardé une règle (passé éloigné)."}
-{"input": "translate Fang to French: a ke vole gni ?", "output": "Qui est-ce qu'il aidera ?"}
-{"input": "translate French to Fang: Tu n'as pas mal au ventre.", "output": "wa wôkh ki abum bi tène"}
-{"input": "translate French to Fang: Il m'a aidé.", "output": "a be vole ma"}
-{"input": "translate Fang to French: Obiang kuma dzing ma", "output": "Obiang m'aurait aimé."}
-{"input": "translate French to Fang: Elle va me voir.", "output": "a ña yene ma"}
-{"input": "translate French to Fang: Nous allons casser un crayon.", "output": "bi ña buin étile"}
-{"input": "translate Fang to French: wa be baghla efêgna ?", "output": "Est-ce que tu as gardé une ardoise ?"}
-{"input": "translate Fang to French: bi kumu ki zu a nda", "output": "Nous ne voulons pas venir à la maison."}
-{"input": "translate French to Fang: Elle peut enseigner.", "output": "a ne yeghle"}
-{"input": "translate French to Fang: Akouré travaille.", "output": "Akouré bo ésèn"}
-{"input": "translate French to Fang: Il peut manger.", "output": "a ne dzi"}
-{"input": "translate Fang to French: Ondo wôkh ki tène", "output": "Ondo n'a pas mal."}
-{"input": "translate Fang to French: Nguema ke yene dzé ?", "output": "Qu'est-ce que Nguema verra ?"}
-{"input": "translate French to Fang: Est-ce qu'il veut chercher un téléphone ?", "output": "a kumu dzeng nkor ?"}
-{"input": "translate French to Fang: Tu es venu à l'école.", "output": "wa be zu sikôlô"}
-{"input": "translate Fang to French: ye Obiang yi ki yame bidzi ?", "output": "Est-ce qu'Obiang ne veut pas cuisiner de la nourriture ?"}
-{"input": "translate French to Fang: Tu aurais eu mal à la tête.", "output": "wa kuma wôkh nlô minsim"}
-{"input": "translate Fang to French: a ñga ke a nda", "output": "Il est allé à la maison (passé éloigné)."}
-{"input": "translate French to Fang: Tu vas cacher un téléphone.", "output": "wa ña chèlè nkor"}
-{"input": "translate Fang to French: mi wôkh abum bi tène ?", "output": "Est-ce que vous avez mal au ventre ?"}
-{"input": "translate French to Fang: Ils veulent cuisiner de la nourriture.", "output": "be kumu yame bidzi"}
-{"input": "translate Fang to French: bi ña buin étile", "output": "Nous allons casser un crayon."}
-{"input": "translate Fang to French: Ovono be mare", "output": "Ovono a couru."}
-{"input": "translate Fang to French: a nyeghe wa ?", "output": "Est-ce qu'il t'aime ?"}
-{"input": "translate French to Fang: Tu vas chercher des médicaments.", "output": "wa ña dzeng mbiang"}
-{"input": "translate French to Fang: Mve Essono a une règle.", "output": "Mve Essono bele ebeign"}
-{"input": "translate French to Fang: Est-ce que je suis fatigué ?", "output": "ye me ne nvorane ?"}
-{"input": "translate Fang to French: be ne dzi", "output": "Ils peuvent manger."}
-{"input": "translate Fang to French: Ovono be kuan mfekh", "output": "Ovono a vendu un cartable."}
-{"input": "translate Fang to French: wa yi ki tile", "output": "Tu ne veux pas écrire."}
-{"input": "translate Fang to French: a ke dzeng nkor ye étile", "output": "Il cherchera un téléphone et un crayon."}
-{"input": "translate French to Fang: Ella ne voit pas Ondo.", "output": "Ella yene ki Ondo"}
-{"input": "translate Fang to French: ye mi kumu ki zu a nda ?", "output": "Est-ce que vous ne voulez pas venir à la maison ?"}
-{"input": "translate French to Fang: Ils cherchent un téléphone et des ciseaux.", "output": "be dzeng nkor ye ndjas"}
-{"input": "translate Fang to French: Mve Essono yi zu a nda ?", "output": "Est-ce que Mve Essono veut venir à la maison ?"}
-{"input": "translate French to Fang: Mba ne t'a pas aimé.", "output": "Mba be dia dzing wa"}
-{"input": "translate French to Fang: Ils n'ont pas aimé Mba.", "output": "be be dia dzing Mba"}
-{"input": "translate Fang to French: bi ña tile", "output": "Nous allons écrire."}
-{"input": "translate Fang to French: ye be kuan ndjas ?", "output": "Est-ce qu'ils vendent des ciseaux ?"}
-{"input": "translate Fang to French: bi yeghe fang", "output": "Nous apprenons le fang."}
-{"input": "translate Fang to French: bi be yene wa", "output": "Nous t'avons vu."}
-{"input": "translate French to Fang: Est-ce que tu manges de la nourriture ?", "output": "ye wa dzi bidzi ?"}
-{"input": "translate Fang to French: a ke kus efime bi nten", "output": "Il achètera une gomme."}
-{"input": "translate Fang to French: mi be dzing Olanda-Eyiba", "output": "Vous avez aimé Olanda-Eyiba."}
-{"input": "translate Fang to French: Mba wôkh ki nzèn", "output": "Mba n'a pas faim."}
-{"input": "translate Fang to French: be sigh gni ?", "output": "Qui est-ce qu'ils haïssent ?"}
-{"input": "translate Fang to French: ma be dia nyong nten éti", "output": "Je n'ai pas pris de cahier."}
-{"input": "translate French to Fang: Est-ce qu'Olanda-Eyiba cherchera un téléphone ?", "output": "ye Olanda-Eyiba ke dzeng nkor ?"}
-{"input": "translate Fang to French: ma be ke vé ?", "output": "Où suis-je allé ?"}
-{"input": "translate French to Fang: Ndong habite à Bitam.", "output": "Ndong ntobe Bitam"}
-{"input": "translate Fang to French: mi yi ki yeghlan ?", "output": "Est-ce que vous ne voulez pas prier ?"}
-{"input": "translate Fang to French: wa ña kus nten", "output": "Tu vas acheter un livre."}
-{"input": "translate French to Fang: Est-ce que nous avons dormi ?", "output": "ye bi be dzôgbo ?"}
-{"input": "translate French to Fang: Est-ce qu'ils me haïssent ?", "output": "ye be sigh ma ?"}
-{"input": "translate French to Fang: Il va commencer.", "output": "a ña sum"}
-{"input": "translate French to Fang: Elle a connu le fang.", "output": "a be yeme fang"}
-{"input": "translate French to Fang: Tu n'as pas cherché de règle.", "output": "wa be dia dzeng ebeign"}
-{"input": "translate French to Fang: Elle haïra Mintsa.", "output": "a ke sigh Mintsa"}
-{"input": "translate Fang to French: ma ke buin dzé ?", "output": "Qu'est-ce que je casserai ?"}
-{"input": "translate French to Fang: Ils vont avoir mal aux dents.", "output": "be ña wôkh mesong bi tène"}
-{"input": "translate French to Fang: Mba dort.", "output": "Mba dzôgbo"}
-{"input": "translate Fang to French: bi be dia yene Mintsa", "output": "Nous n'avons pas vu Mintsa."}
-{"input": "translate Fang to French: Akouré be dia kus mbiang", "output": "Akouré n'a pas acheté de médicaments."}
-{"input": "translate French to Fang: Olanda-Eyiba enseignera le fang.", "output": "Olanda-Eyiba ke yeghle fang"}
-{"input": "translate French to Fang: Tu vas vendre un téléphone.", "output": "wa ña kuan nkor"}
-{"input": "translate French to Fang: Tu ne prends pas de médicaments.", "output": "wa nyong ki mbiang"}
-{"input": "translate Fang to French: ma ña zu sikôlô", "output": "Je vais venir à l'école."}
-{"input": "translate French to Fang: Je cherche un crayon et un livre.", "output": "ma dzeng étile ye nten"}
-{"input": "translate Fang to French: wa be wôkh évé", "output": "Tu as eu soif."}
-{"input": "translate French to Fang: Ondo n'a pas mal.", "output": "Ondo wôkh ki tène"}
-{"input": "translate French to Fang: Elle vend un crayon et une ardoise.", "output": "a kuan étile ye efêgna"}
-{"input": "translate Fang to French: ma dzeng ndjas", "output": "Je cherche des ciseaux."}
-{"input": "translate Fang to French: mi ke sigh Ovono", "output": "Vous haïrez Ovono."}
-{"input": "translate Fang to French: be kuma dzi", "output": "Ils auraient mangé."}
-{"input": "translate Fang to French: Olanda-Eyiba ne nvorane", "output": "Olanda-Eyiba est fatigué."}
-{"input": "translate French to Fang: Qu'est-ce qu'elle a mangé ?", "output": "a be dzi dzé ?"}
-{"input": "translate Fang to French: be ñga ke a nda", "output": "Ils sont allés à la maison (passé éloigné)."}
-{"input": "translate French to Fang: J'ai vendu une ardoise et de la nourriture.", "output": "ma be kuan efêgna ye bidzi"}
-{"input": "translate French to Fang: Est-ce qu'ils prennent un livre ?", "output": "ye be nyong nten ?"}
-{"input": "translate Fang to French: Eyang ña dzo", "output": "Eyang va dire."}
-{"input": "translate Fang to French: Mve Essono ke dzôgbo", "output": "Mve Essono dormira."}
-{"input": "translate Fang to French: be ke ke a nda", "output": "Ils iront à la maison."}
-{"input": "translate Fang to French: ma tile dzé ?", "output": "Qu'est-ce que j'écris ?"}
-{"input": "translate Fang to French: eyola dzam ene Olanda-Eyiba", "output": "Mon nom, c'est Olanda-Eyiba."}
+{"input": "translate Fang to French: ye bi kumu dzi ?", "output": "Est-ce que nous voulons manger ?"}
+{"input": "translate French to Fang: Je n'ai pas caché de cartable.", "output": "ma be dia chèlè mfekh"}
+{"input": "translate French to Fang: Qui est-ce qu'elle a haï ?", "output": "a be sigh gni ?"}
+{"input": "translate French to Fang: Mve Essono n'a pas mal à la tête.", "output": "Mve Essono wôkh ki nlô minsim"}
+{"input": "translate Fang to French: bi be dia wôkh abum bi tène", "output": "Nous n'avons pas eu mal au ventre."}
+{"input": "translate French to Fang: Il ne garde pas de gomme.", "output": "a baghla ki efime bi nten"}
+{"input": "translate Fang to French: ye be ke dzeng étile ?", "output": "Est-ce qu'ils chercheront un crayon ?"}
+{"input": "translate French to Fang: Est-ce que j'ai prié ?", "output": "ye ma be yeghlan ?"}
+{"input": "translate Fang to French: ye Nguema be baghla nten ?", "output": "Est-ce que Nguema a gardé un livre ?"}
+{"input": "translate French to Fang: J'achète une ardoise.", "output": "ma kus efêgna"}
+{"input": "translate French to Fang: Ils sont fatigués ?", "output": "be ne nvorane ?"}
+{"input": "translate Fang to French: ma chèlè ki skôs", "output": "Je ne cache pas de stylo."}
+{"input": "translate French to Fang: Est-ce qu'elle vendra une ardoise ?", "output": "a ke kuan efêgna ?"}
+{"input": "translate French to Fang: Ondo a cherché un téléphone.", "output": "Ondo be dzeng nkor"}
+{"input": "translate Fang to French: Mba zu ki a nda", "output": "Mba ne vient pas à la maison."}
+{"input": "translate French to Fang: Est-ce que nous cassons une règle ?", "output": "bi buin ebeign ?"}
+{"input": "translate French to Fang: Vous connaîtrez le fang.", "output": "mi ke yeme fang"}
+{"input": "translate Fang to French: ye mi ne vak ?", "output": "Est-ce que vous êtes contents ?"}
+{"input": "translate French to Fang: Nous envoyons un livre.", "output": "bi lom nten"}
+{"input": "translate French to Fang: Il est venu à la maison (passé éloigné).", "output": "a ñga zu a nda"}
+{"input": "translate French to Fang: Est-ce qu'Ella gardera une éponge ?", "output": "ye Ella ke baghla efime bi kang ?"}
+{"input": "translate French to Fang: Mintsa ne va pas à la maison.", "output": "Mintsa ke ki a nda"}
+{"input": "translate Fang to French: Eyang chèlè ki nten", "output": "Eyang ne cache pas de livre."}
+{"input": "translate Fang to French: Ella ña sigh wa", "output": "Ella va te haïr."}
+{"input": "translate Fang to French: mi yi ki zu a nda", "output": "Vous ne voulez pas venir à la maison."}
+{"input": "translate Fang to French: ye a ke kuan bidzi ?", "output": "Est-ce qu'il vendra de la nourriture ?"}
+{"input": "translate Fang to French: be ña kus nten éti", "output": "Ils vont acheter un cahier."}
+{"input": "translate Fang to French: mbolo, ye one Ovono mwague ?", "output": "Bonjour Ovono, comment ça va ?"}
+{"input": "translate French to Fang: Ils veulent apprendre le fang.", "output": "be kumu yeghe fang"}
+{"input": "translate Fang to French: wa ke yeghle fang", "output": "Tu enseigneras le fang."}
+{"input": "translate Fang to French: wa ke bele nkor", "output": "Tu auras un téléphone."}
+{"input": "translate Fang to French: mi be bele bidzi", "output": "Vous avez eu de la nourriture."}
+{"input": "translate French to Fang: Vous n'avez pas eu mal.", "output": "mi be dia wôkh tène"}
+{"input": "translate French to Fang: Est-ce que j'ai vendu une éponge ?", "output": "ma be kuan efime bi kang ?"}
+{"input": "translate Fang to French: mi tebe ki", "output": "Vous ne vous levez pas."}
+{"input": "translate French to Fang: Est-ce qu'Ondo sait parler fang ?", "output": "Ondo yeme kobe fang ?"}
+{"input": "translate Fang to French: Ondo yeme kobe fang ?", "output": "Est-ce qu'Ondo sait parler fang ?"}
+{"input": "translate French to Fang: Mve Essono n'a pas fini.", "output": "Mve Essono be dia mane"}
+{"input": "translate Fang to French: a baghla ki efime bi nten", "output": "Il ne garde pas de gomme."}
+{"input": "translate French to Fang: Est-ce que vous prendrez une gomme ?", "output": "ye mi ke nyong efime bi nten ?"}
+{"input": "translate French to Fang: Ndong a écrit un livre.", "output": "Ndong be tile nten"}
+{"input": "translate Fang to French: ye be ne nvorane ?", "output": "Est-ce qu'ils sont fatigués ?"}
 {"input": "translate French to Fang: Mintsa va avoir mal.", "output": "Mintsa ña wôkh tène"}
-{"input": "translate Fang to French: ma yeme kobe fang", "output": "Je sais parler fang."}
-{"input": "translate French to Fang: Est-ce qu'elle est à la maison ?", "output": "a ne a nda ?"}
-{"input": "translate French to Fang: J'aimerai Ondo.", "output": "ma ke dzing Ondo"}
-{"input": "translate Fang to French: wa wôkh nlô minsim ?", "output": "Est-ce que tu as mal à la tête ?"}
-{"input": "translate Fang to French: ma ke dzeng skôs", "output": "Je chercherai un stylo."}
-{"input": "translate French to Fang: Nous ne voulons pas apprendre le fang.", "output": "bi kumu ki yeghe fang"}
-{"input": "translate French to Fang: Est-ce qu'il va à la maison ?", "output": "a ke a nda ?"}
-{"input": "translate Fang to French: Mve Essono ña yeghe fang", "output": "Mve Essono va apprendre le fang."}
-{"input": "translate Fang to French: wa vé ki", "output": "Tu ne te réveilles pas."}
-{"input": "translate French to Fang: Vous cherchez des médicaments.", "output": "mi dzeng mbiang"}
-{"input": "translate French to Fang: Tu n'as pas soif.", "output": "wa wôkh ki évé"}
-{"input": "translate Fang to French: mi bele ki nten", "output": "Vous n'avez pas de livre."}
-{"input": "translate Fang to French: a kumu ki mare", "output": "Il ne veut pas courir."}
-{"input": "translate Fang to French: a nyeghe ki Nguema", "output": "Il n'aime pas Nguema."}
-{"input": "translate French to Fang: Est-ce que vous ne savez pas enseigner le fang ?", "output": "mi yeme ki yeghle fang ?"}
-{"input": "translate French to Fang: Nous t'aurions aimé.", "output": "bi kuma dzing wa"}
-{"input": "translate Fang to French: bi ña kus ndjas", "output": "Nous allons acheter des ciseaux."}
-{"input": "translate Fang to French: ye be baghla efime bi nten ?", "output": "Est-ce qu'ils gardent une gomme ?"}
-{"input": "translate French to Fang: Je suis désolé.", "output": "dji ye ma"}
-{"input": "translate French to Fang: Ils vendront un stylo.", "output": "be ke kuan skôs"}
-{"input": "translate French to Fang: Ils n'ont pas aimé Ella.", "output": "be be dia dzing Ella"}
-{"input": "translate Fang to French: ye ma yi yeghlan ?", "output": "Est-ce que je veux prier ?"}
-{"input": "translate Fang to French: bi bôm ?", "output": "Est-ce que nous racontons ?"}
-{"input": "translate French to Fang: Mintsa cherchera un cartable et un crayon.", "output": "Mintsa ke dzeng mfekh ye étile"}
-{"input": "translate French to Fang: Tu n'as pas mal à la tête.", "output": "wa wôkh ki nlô minsim"}
-{"input": "translate Fang to French: be ke kus dzé ?", "output": "Qu'est-ce qu'ils achèteront ?"}
-{"input": "translate French to Fang: J'aurais acheté un cahier.", "output": "ma kuma kus nten éti"}
-{"input": "translate Fang to French: a vole gni ?", "output": "Qui est-ce qu'il aide ?"}
-{"input": "translate French to Fang: Je chercherai un stylo.", "output": "ma ke dzeng skôs"}
-{"input": "translate French to Fang: Il n'a pas pris de livre.", "output": "a be dia nyong nten"}
-{"input": "translate Fang to French: Eyang ke zu sikôlô ?", "output": "Est-ce qu'Eyang viendra à l'école ?"}
-{"input": "translate Fang to French: me ne nkoan", "output": "Je suis malade."}
-{"input": "translate French to Fang: Il peut acheter.", "output": "a ne kus"}
-{"input": "translate French to Fang: Est-ce qu'il a acheté un stylo ?", "output": "ye a be kus skôs ?"}
-{"input": "translate French to Fang: Elle aura un téléphone et un crayon.", "output": "a ke bele nkor ye étile"}
-{"input": "translate French to Fang: Est-ce que nous ne voulons pas aller à l'école ?", "output": "ye bi kumu ki ke sikôlô ?"}
-{"input": "translate Fang to French: ye wa be kobe fang ?", "output": "Est-ce que tu as parlé fang ?"}
-{"input": "translate French to Fang: Tu ne vois pas Akouré.", "output": "wa yene ki Akouré"}
+{"input": "translate French to Fang: Est-ce que je veux enseigner le fang ?", "output": "ma kumu yeghle fang ?"}
+{"input": "translate French to Fang: Qu'est-ce que vous prenez ?", "output": "mi nyong dzé ?"}
+{"input": "translate Fang to French: Eyang be vole Olanda-Eyiba", "output": "Eyang a aidé Olanda-Eyiba."}
+{"input": "translate Fang to French: be ña kus nkor", "output": "Ils vont acheter un téléphone."}
+{"input": "translate French to Fang: Vous m'aimez.", "output": "mi dzing ma"}
+{"input": "translate French to Fang: Mintsa n'a pas fini.", "output": "Mintsa be dia mane"}
+{"input": "translate Fang to French: a kuma yene ma", "output": "Il m'aurait vu."}
+{"input": "translate Fang to French: ma yi ki yeghe fang ?", "output": "Est-ce que je ne veux pas apprendre le fang ?"}
+{"input": "translate French to Fang: Ils sont allés à l'école (passé éloigné).", "output": "be ñga ke sikôlô"}
+{"input": "translate Fang to French: bi kuma zu sikôlô", "output": "Nous serions venus à l'école."}
+{"input": "translate Fang to French: Mve Essono bo ésèn", "output": "Mve Essono travaille."}
+{"input": "translate French to Fang: Nous avons acheté une éponge.", "output": "bi be kus efime bi kang"}
+{"input": "translate French to Fang: Ils se seraient arrêtés.", "output": "be kuma sim"}
+{"input": "translate Fang to French: ma be dzeng nkor ye bidzi", "output": "J'ai cherché un téléphone et de la nourriture."}
+{"input": "translate Fang to French: a ne nkoan", "output": "Elle est malade."}
+{"input": "translate French to Fang: J'aurai une règle.", "output": "ma ke bele ebeign"}
+{"input": "translate French to Fang: Vous venez à la maison.", "output": "mi zu a nda"}
+{"input": "translate French to Fang: J'ai gardé une éponge.", "output": "ma be baghla efime bi kang"}
+{"input": "translate Fang to French: be ña yene wa", "output": "Ils vont te voir."}
+{"input": "translate Fang to French: be ke yene Mba", "output": "Ils verront Mba."}
+{"input": "translate French to Fang: Est-ce qu'Olanda-Eyiba te voit ?", "output": "ye Olanda-Eyiba yene wa ?"}
+{"input": "translate Fang to French: mi ke yeme fang", "output": "Vous connaîtrez le fang."}
+{"input": "translate French to Fang: Tu aurais acheté un cahier.", "output": "wa kuma kus nten éti"}
+{"input": "translate Fang to French: Ovono be dia yeghe fang", "output": "Ovono n'a pas appris le fang."}
+{"input": "translate French to Fang: Est-ce que nous voulons manger ?", "output": "ye bi kumu dzi ?"}
+{"input": "translate Fang to French: bi ke ke a nda", "output": "Nous irons à la maison."}
+{"input": "translate French to Fang: Tu vas connaître le fang.", "output": "wa ña yeme fang"}
+{"input": "translate Fang to French: ma be nyong nten éti", "output": "J'ai pris un cahier."}
+{"input": "translate French to Fang: Est-ce qu'ils vendront un stylo ?", "output": "ye be ke kuan skôs ?"}
+{"input": "translate French to Fang: Mve Essono est venu à l'école.", "output": "Mve Essono be zu sikôlô"}
+{"input": "translate French to Fang: Elle vend une ardoise.", "output": "a kuan efêgna"}
+{"input": "translate Fang to French: a be vole ma", "output": "Elle m'a aidé."}
+{"input": "translate Fang to French: ye be nyong nten ?", "output": "Est-ce qu'ils prennent un livre ?"}
+{"input": "translate Fang to French: wa be kuan nten ye mfekh", "output": "Tu as vendu un livre et un cartable."}
+{"input": "translate French to Fang: Tu n'as pas vendu de téléphone.", "output": "wa be dia kuan nkor"}
+{"input": "translate French to Fang: Nous ne parlons pas fang.", "output": "bi kobe ki fang"}
+{"input": "translate Fang to French: wa ñga dzi", "output": "Tu as mangé (passé éloigné)."}
+{"input": "translate French to Fang: Ils verront Mba.", "output": "be ke yene Mba"}
+{"input": "translate Fang to French: be be sim ?", "output": "Est-ce qu'ils se sont arrêtés ?"}
+{"input": "translate Fang to French: Akouré yeghle fang", "output": "Akouré enseigne le fang."}
+{"input": "translate Fang to French: a be dia wôkh nlô minsim", "output": "Elle n'a pas eu mal à la tête."}
+{"input": "translate French to Fang: Olanda-Eyiba habite à Bitam.", "output": "Olanda-Eyiba ntobe Bitam"}
+{"input": "translate Fang to French: Ella ntobe Bitam", "output": "Ella habite à Bitam."}
+{"input": "translate Fang to French: Ondo bôm ki", "output": "Ondo ne raconte pas."}
+{"input": "translate French to Fang: Je garde une éponge.", "output": "ma baghla efime bi kang"}
+{"input": "translate Fang to French: a ña wôkh évé", "output": "Il va avoir soif."}
+{"input": "translate Fang to French: bi zu a nda ?", "output": "Est-ce que nous venons à la maison ?"}
+{"input": "translate French to Fang: Est-ce qu'ils sont fatigués ?", "output": "ye be ne nvorane ?"}
+{"input": "translate Fang to French: bi be dia mane", "output": "Nous n'avons pas fini."}
+{"input": "translate Fang to French: ma ña wôkh évé", "output": "Je vais avoir soif."}
+{"input": "translate Fang to French: ma be dia chèlè mfekh", "output": "Je n'ai pas caché de cartable."}
+{"input": "translate Fang to French: wa ña kuan nkor", "output": "Tu vas vendre un téléphone."}
+{"input": "translate French to Fang: Nguema a vendu un téléphone (passé éloigné).", "output": "Nguema ñga kuan nkor"}
+{"input": "translate French to Fang: Il ne m'aide pas.", "output": "a vole ki ma"}
+{"input": "translate French to Fang: Est-ce que tu es allé à l'école ?", "output": "wa be ke sikôlô ?"}
+{"input": "translate French to Fang: Ils auraient acheté une ardoise.", "output": "be kuma kus efêgna"}
+{"input": "translate French to Fang: Eyang a aidé Olanda-Eyiba.", "output": "Eyang be vole Olanda-Eyiba"}
+{"input": "translate French to Fang: Est-ce que Nguema dormira ?", "output": "ye Nguema ke dzôgbo ?"}
+{"input": "translate French to Fang: Il travaille.", "output": "a bo ésèn"}
+{"input": "translate French to Fang: Tu chercheras un livre et de la nourriture.", "output": "wa ke dzeng nten ye bidzi"}
+{"input": "translate Fang to French: Eyang vole Ella", "output": "Eyang aide Ella."}
+{"input": "translate French to Fang: Vous avez eu de la nourriture.", "output": "mi be bele bidzi"}
+{"input": "translate Fang to French: wa be yene ma", "output": "Tu m'as vu."}
+{"input": "translate Fang to French: bi be baghla skôs", "output": "Nous avons gardé un stylo."}
+{"input": "translate Fang to French: be be dia zu a nda", "output": "Ils ne sont pas venus à la maison."}
+{"input": "translate French to Fang: Nous n'avons pas fini.", "output": "bi be dia mane"}
+{"input": "translate French to Fang: Nous ne voulons pas venir à la maison.", "output": "bi kumu ki zu a nda"}
+{"input": "translate French to Fang: Est-ce qu'Obiang vient à l'école ?", "output": "Obiang zu sikôlô ?"}
+{"input": "translate Fang to French: Olanda-Eyiba ne olune", "output": "Olanda-Eyiba est fâché."}
+{"input": "translate French to Fang: Elle cache une éponge.", "output": "a chèlè efime bi kang"}
+{"input": "translate French to Fang: Tu peux parler.", "output": "wa ne kobe"}
+{"input": "translate French to Fang: Il va avoir soif.", "output": "a ña wôkh évé"}
+{"input": "translate French to Fang: Ovono n'achète pas de règle.", "output": "Ovono kus ki ebeign"}
+{"input": "translate Fang to French: ô tagha kobe", "output": "Ne parle pas."}
+{"input": "translate French to Fang: Ne parle pas.", "output": "ô tagha kobe"}
+{"input": "translate French to Fang: Nous n'avons pas eu mal au ventre.", "output": "bi be dia wôkh abum bi tène"}
+{"input": "translate French to Fang: Il va aller à l'école.", "output": "a ña ke sikôlô"}
+{"input": "translate Fang to French: a chèlè efime bi kang", "output": "Elle cache une éponge."}
+{"input": "translate Fang to French: mi be dia vole Mintsa", "output": "Vous n'avez pas aidé Mintsa."}
+{"input": "translate Fang to French: Olanda-Eyiba ntobe Bitam", "output": "Olanda-Eyiba habite à Bitam."}
+{"input": "translate French to Fang: Ovono n'a pas appris le fang.", "output": "Ovono be dia yeghe fang"}
+{"input": "translate French to Fang: Est-ce qu'il est venu à la maison ?", "output": "a be zu a nda ?"}
+{"input": "translate Fang to French: ma ñga dzeng efêgna", "output": "J'ai cherché une ardoise (passé éloigné)."}
+{"input": "translate Fang to French: wa yi zu a nda", "output": "Tu veux venir à la maison."}
+{"input": "translate Fang to French: Mve Essono wôkh ki nlô minsim", "output": "Mve Essono n'a pas mal à la tête."}
+{"input": "translate Fang to French: be wôkh tène ?", "output": "Est-ce qu'ils ont mal ?"}
+{"input": "translate French to Fang: Nous avons gardé un stylo.", "output": "bi be baghla skôs"}
+{"input": "translate French to Fang: Mon nom, c'est Mba.", "output": "eyola dzam ene Mba"}
+{"input": "translate French to Fang: Est-ce que vous êtes contents ?", "output": "ye mi ne vak ?"}
+{"input": "translate Fang to French: a ña wôkh mesong bi tène", "output": "Il va avoir mal aux dents."}
+{"input": "translate Fang to French: mi buin nkor ?", "output": "Est-ce que vous cassez un téléphone ?"}
+{"input": "translate French to Fang: Tu chercheras une règle et un téléphone.", "output": "wa ke dzeng ebeign ye nkor"}
+{"input": "translate French to Fang: J'ai une ardoise et une règle.", "output": "ma bele efêgna ye ebeign"}
+{"input": "translate French to Fang: Tu vas enseigner le fang.", "output": "wa ña yeghle fang"}
+{"input": "translate Fang to French: ye mi ke nyong efime bi nten ?", "output": "Est-ce que vous prendrez une gomme ?"}
+{"input": "translate French to Fang: Est-ce qu'ils ont mal ?", "output": "be wôkh tène ?"}
+{"input": "translate French to Fang: Nous n'avons pas cherché de crayon.", "output": "bi be dia dzeng étile"}
+{"input": "translate French to Fang: Vous viendrez à la maison.", "output": "mi ke zu a nda"}
+{"input": "translate French to Fang: Est-ce que nous cherchons une gomme ?", "output": "bi dzeng efime bi nten ?"}
+{"input": "translate French to Fang: Où ira Eyang ?", "output": "Eyang ke ke vé ?"}
+{"input": "translate Fang to French: mi be dia kuan ebeign", "output": "Vous n'avez pas vendu de règle."}
+{"input": "translate French to Fang: Vous allez connaître le fang.", "output": "mi ña yeme fang"}
+{"input": "translate Fang to French: bi vole ki Nguema", "output": "Nous n'aidons pas Nguema."}
+{"input": "translate Fang to French: bi kumu kus skôs", "output": "Nous voulons acheter un stylo."}
+{"input": "translate Fang to French: wa be dia chèlè ndjas", "output": "Tu n'as pas caché de ciseaux."}
+{"input": "translate French to Fang: Est-ce que vous avez gardé une règle ?", "output": "ye mi be baghla ebeign ?"}
+{"input": "translate French to Fang: Nous n'aidons pas Nguema.", "output": "bi vole ki Nguema"}
+{"input": "translate Fang to French: wa ña yeghle fang", "output": "Tu vas enseigner le fang."}
+{"input": "translate French to Fang: Akouré est fâché.", "output": "Akouré ne olune"}
+{"input": "translate French to Fang: Est-ce qu'ils prennent un livre ?", "output": "ye be nyong nten ?"}
+{"input": "translate French to Fang: Mba ne vient pas à la maison.", "output": "Mba zu ki a nda"}
+{"input": "translate French to Fang: Il va avoir mal aux dents.", "output": "a ña wôkh mesong bi tène"}
+{"input": "translate French to Fang: J'ai cherché une ardoise (passé éloigné).", "output": "ma ñga dzeng efêgna"}
+{"input": "translate Fang to French: ye wa wôkh ki abum bi tène ?", "output": "Est-ce que tu n'as pas mal au ventre ?"}
+{"input": "translate French to Fang: Il finira.", "output": "a ke mane"}
+{"input": "translate French to Fang: Ils achèteront des ciseaux.", "output": "be ke kus ndjas"}
+{"input": "translate Fang to French: mi ña yeme fang", "output": "Vous allez connaître le fang."}
+{"input": "translate French to Fang: Est-ce que j'ai enseigné le fang ?", "output": "ye ma be yeghle fang ?"}
+{"input": "translate Fang to French: ma ke bele ebeign", "output": "J'aurai une règle."}
+{"input": "translate Fang to French: wa woban", "output": "Tu te laves."}
+{"input": "translate Fang to French: wa ña yeme fang", "output": "Tu vas connaître le fang."}
+{"input": "translate Fang to French: wa ke yeme fang", "output": "Tu connaîtras le fang."}
+{"input": "translate French to Fang: Vous avez mal à la tête.", "output": "mi wôkh nlô minsim"}
+{"input": "translate Fang to French: mi be dia wôkh tène", "output": "Vous n'avez pas eu mal."}
+{"input": "translate Fang to French: mi wôkh nlô minsim", "output": "Vous avez mal à la tête."}
+{"input": "translate French to Fang: Vous prendrez un livre.", "output": "mi ke nyong nten"}
+{"input": "translate French to Fang: Est-ce que vous voulez dormir ?", "output": "ye mi kumu dzôgbo ?"}
+{"input": "translate French to Fang: Ils vont te voir.", "output": "be ña yene wa"}
+{"input": "translate Fang to French: wa be yame dzé ?", "output": "Qu'est-ce que tu as cuisiné ?"}
+{"input": "translate Fang to French: ma be baghla efime bi kang", "output": "J'ai gardé une éponge."}
+{"input": "translate French to Fang: Bonjour Mba, comment ça va ?", "output": "mbolo, ye one Mba mwague ?"}
+{"input": "translate Fang to French: ma bele efêgna ye ebeign", "output": "J'ai une ardoise et une règle."}
+{"input": "translate French to Fang: Ella va te haïr.", "output": "Ella ña sigh wa"}
+{"input": "translate French to Fang: Nguema a caché une règle.", "output": "Nguema be chèlè ebeign"}
+{"input": "translate French to Fang: Ils vont acheter un cahier.", "output": "be ña kus nten éti"}
+{"input": "translate French to Fang: Ils sont fâchés.", "output": "be ne olune"}
+{"input": "translate Fang to French: bi sigh Nguema", "output": "Nous haïssons Nguema."}
+{"input": "translate Fang to French: be kumu ki mare", "output": "Ils ne veulent pas courir."}
+{"input": "translate Fang to French: mi dzing ma", "output": "Vous m'aimez."}
+{"input": "translate Fang to French: me ne nkoan ?", "output": "Est-ce que je suis malade ?"}
+{"input": "translate Fang to French: mi sigh gni ?", "output": "Qui est-ce que vous haïssez ?"}
+{"input": "translate Fang to French: mi wôkh ki nlô minsim ?", "output": "Est-ce que vous n'avez pas mal à la tête ?"}
+{"input": "translate French to Fang: J'ai haï Nguema.", "output": "ma be sigh Nguema"}
+{"input": "translate Fang to French: a ñga zu a nda", "output": "Il est venu à la maison (passé éloigné)."}
+{"input": "translate Fang to French: mi be yene Nguema", "output": "Vous avez vu Nguema."}
+{"input": "translate Fang to French: wa ña sô sikôlô", "output": "Tu vas venir à l'école."}
+{"input": "translate Fang to French: ye Olanda-Eyiba yene wa ?", "output": "Est-ce qu'Olanda-Eyiba te voit ?"}
+{"input": "translate French to Fang: Elle est à la maison.", "output": "a ne a nda"}
+{"input": "translate French to Fang: Bonjour Ondo, comment ça va ?", "output": "mbolo, ye one Ondo mwague ?"}
+{"input": "translate Fang to French: a buin étile ?", "output": "Est-ce qu'il casse un crayon ?"}
+{"input": "translate French to Fang: Vous vous seriez arrêtés.", "output": "mi kuma sim"}
+{"input": "translate French to Fang: Tu aurais envoyé un livre.", "output": "wa kuma lom nten"}
+{"input": "translate Fang to French: Ella sigh wa", "output": "Ella te hait."}
+{"input": "translate French to Fang: Est-ce que vous n'avez pas mal à la tête ?", "output": "mi wôkh ki nlô minsim ?"}
+{"input": "translate Fang to French: eyola dzam ene Mba", "output": "Mon nom, c'est Mba."}
+{"input": "translate Fang to French: ma baghla efime bi kang", "output": "Je garde une éponge."}
+{"input": "translate French to Fang: Elle n'a pas eu mal à la tête.", "output": "a be dia wôkh nlô minsim"}
+{"input": "translate Fang to French: ye wa yi ki yeghe fang ?", "output": "Est-ce que tu ne veux pas apprendre le fang ?"}
+{"input": "translate Fang to French: ye be ke kuan skôs ?", "output": "Est-ce qu'ils vendront un stylo ?"}
+{"input": "translate French to Fang: Vous avez vu Nguema.", "output": "mi be yene Nguema"}
+{"input": "translate Fang to French: a baghla efime bi kang ?", "output": "Est-ce qu'elle garde une éponge ?"}
+{"input": "translate French to Fang: Où va Mintsa ?", "output": "Mintsa ke vé ?"}
+{"input": "translate Fang to French: wa kuma lom nten", "output": "Tu aurais envoyé un livre."}
+{"input": "translate Fang to French: a be bôm", "output": "Elle a raconté."}
+{"input": "translate French to Fang: Nous t'avons aimé.", "output": "bi be dzing wa"}
+{"input": "translate Fang to French: bi be dia dzing wa", "output": "Nous ne t'avons pas aimé."}
 {"input": "translate Fang to French: ye be kumu ki yeghe fang ?", "output": "Est-ce qu'ils ne veulent pas apprendre le fang ?"}
-{"input": "translate French to Fang: Il n'a pas vu Ondo.", "output": "a be dia yene Ondo"}
-{"input": "translate Fang to French: mi wôkh ki tène", "output": "Vous n'avez pas mal."}
-{"input": "translate French to Fang: Il a gardé un cartable.", "output": "a be baghla mfekh"}
-{"input": "translate Fang to French: ma be dia dzi bidzi", "output": "Je n'ai pas mangé de nourriture."}
-{"input": "translate Fang to French: mi be dzing Akouré", "output": "Vous avez aimé Akouré."}
-{"input": "translate French to Fang: Est-ce que Mve Essono racontera ?", "output": "ye Mve Essono ke bôm ?"}
-{"input": "translate French to Fang: Je t'ai vu.", "output": "ma be yene wa"}
-{"input": "translate Fang to French: wa kuma baghla étile", "output": "Tu aurais gardé un crayon."}
-{"input": "translate Fang to French: me ne ewula na Nguema", "output": "Je m'appelle Nguema."}
-{"input": "translate Fang to French: me ne fame", "output": "Je suis un homme."}
-{"input": "translate Fang to French: me ne y'ôkeñ", "output": "J'ai un couteau."}
+{"input": "translate French to Fang: Il a parlé.", "output": "a be kobe"}
+{"input": "translate French to Fang: Ella te hait.", "output": "Ella sigh wa"}
+{"input": "translate French to Fang: Tu aurais cherché un cahier.", "output": "wa kuma dzeng nten éti"}
+{"input": "translate Fang to French: bi be kus nkor ye mfekh", "output": "Nous avons acheté un téléphone et un cartable."}
+{"input": "translate French to Fang: Vous m'auriez aidé.", "output": "mi kuma vole ma"}
+{"input": "translate Fang to French: Mve Essono be dia mane", "output": "Mve Essono n'a pas fini."}
+{"input": "translate Fang to French: be ke kus ndjas", "output": "Ils achèteront des ciseaux."}
+{"input": "translate Fang to French: be ne nvorane ?", "output": "Ils sont fatigués ?"}
+{"input": "translate Fang to French: ye wa kumu dzi ?", "output": "Est-ce que tu veux manger ?"}
+{"input": "translate French to Fang: Ella t'aurait haï.", "output": "Ella kuma sigh wa"}
+{"input": "translate French to Fang: Ondo ne raconte pas.", "output": "Ondo bôm ki"}
+{"input": "translate Fang to French: ma chèlè ndjas ?", "output": "Est-ce que je cache des ciseaux ?"}
+{"input": "translate French to Fang: Qui est-ce que vous haïssez ?", "output": "mi sigh gni ?"}
+{"input": "translate Fang to French: bi lom nten", "output": "Nous envoyons un livre."}
+{"input": "translate Fang to French: be yene Ondo", "output": "Ils voient Ondo."}
+{"input": "translate Fang to French: mi wôkh mesong bi tène", "output": "Vous avez mal aux dents."}
+{"input": "translate Fang to French: ma vole ki wa", "output": "Je ne t'aide pas."}
+{"input": "translate Fang to French: Mintsa ke vé ?", "output": "Où va Mintsa ?"}
+{"input": "translate French to Fang: Est-ce que Nguema a gardé un livre ?", "output": "ye Nguema be baghla nten ?"}
+{"input": "translate Fang to French: mi zu a nda", "output": "Vous venez à la maison."}
+{"input": "translate Fang to French: ye a sim ?", "output": "Est-ce qu'il s'arrête ?"}
+{"input": "translate French to Fang: Eyang travaille.", "output": "Eyang bo ésèn"}
+{"input": "translate Fang to French: a be sigh gni ?", "output": "Qui est-ce qu'elle a haï ?"}
+{"input": "translate Fang to French: Ndong kuma sile", "output": "Ndong aurait demandé."}
+{"input": "translate Fang to French: Mintsa ña wôkh tène", "output": "Mintsa va avoir mal."}
+{"input": "translate French to Fang: Est-ce qu'il ne veut pas manger ?", "output": "ye a kumu ki dzi ?"}
+{"input": "translate French to Fang: Mintsa ne cherche pas de téléphone.", "output": "Mintsa dzeng ki nkor"}
+{"input": "translate Fang to French: ma ke dzing gni ?", "output": "Qui est-ce que j'aimerai ?"}
+{"input": "translate French to Fang: Tu vas avoir de la nourriture.", "output": "wa ña bele bidzi"}
+{"input": "translate Fang to French: mi kuma vole ma", "output": "Vous m'auriez aidé."}
+{"input": "translate French to Fang: Vous ne vous levez pas.", "output": "mi tebe ki"}
+{"input": "translate Fang to French: bi kumu ki zu a nda", "output": "Nous ne voulons pas venir à la maison."}
+{"input": "translate French to Fang: Ovono est malade.", "output": "Ovono ne nkoan"}
+{"input": "translate French to Fang: Vous êtes à la maison.", "output": "mi ne a nda"}
+{"input": "translate Fang to French: bi kobe ki fang", "output": "Nous ne parlons pas fang."}
+{"input": "translate French to Fang: Il vend un cartable et un livre.", "output": "a kuan mfekh ye nten"}
+{"input": "translate Fang to French: mi wôkh ki nzèn", "output": "Vous n'avez pas faim."}
+{"input": "translate French to Fang: Nous haïssons Nguema.", "output": "bi sigh Nguema"}
+{"input": "translate French to Fang: Nous allons dormir.", "output": "bi ña dzôgbo"}
+{"input": "translate Fang to French: ma be dzing Mintsa", "output": "J'ai aimé Mintsa."}
+{"input": "translate French to Fang: Eyang va bien.", "output": "Eyang ne mwague"}
+{"input": "translate French to Fang: Olanda-Eyiba est fâché.", "output": "Olanda-Eyiba ne olune"}
+{"input": "translate French to Fang: Vous n'avez pas vendu de règle.", "output": "mi be dia kuan ebeign"}
+{"input": "translate Fang to French: a be zu a nda ?", "output": "Est-ce qu'il est venu à la maison ?"}
+{"input": "translate French to Fang: Mve Essono travaille.", "output": "Mve Essono bo ésèn"}
+{"input": "translate French to Fang: Nous avons acheté un téléphone et un cartable.", "output": "bi be kus nkor ye mfekh"}
+{"input": "translate French to Fang: Est-ce qu'ils veulent venir à la maison ?", "output": "be kumu zu a nda ?"}
+{"input": "translate French to Fang: Est-ce que nous venons à la maison ?", "output": "bi zu a nda ?"}
+{"input": "translate Fang to French: a ke sigh Mintsa", "output": "Il haïra Mintsa."}
+{"input": "translate Fang to French: a be sile", "output": "Il a demandé."}
+{"input": "translate Fang to French: be kuma kus efêgna", "output": "Ils auraient acheté une ardoise."}
+{"input": "translate Fang to French: wa ke dzeng nten ye bidzi", "output": "Tu chercheras un livre et de la nourriture."}
+{"input": "translate Fang to French: Nguema wôkh ki abum bi tène ?", "output": "Est-ce que Nguema n'a pas mal au ventre ?"}
+{"input": "translate French to Fang: Est-ce que vous n'avez pas faim ?", "output": "mi wôkh ki nzèn ?"}
+{"input": "translate French to Fang: Je ne cherche pas de médicaments.", "output": "ma dzeng ki mbiang"}
+{"input": "translate Fang to French: Nguema be chèlè ebeign", "output": "Nguema a caché une règle."}
+{"input": "translate French to Fang: Nous travaillons.", "output": "bi bo ésèn"}
+{"input": "translate French to Fang: J'ai connu le fang.", "output": "ma be yeme fang"}
+{"input": "translate Fang to French: wa ke dzeng ebeign ye nkor", "output": "Tu chercheras une règle et un téléphone."}
+{"input": "translate French to Fang: Eyang aide Ella.", "output": "Eyang vole Ella"}
+{"input": "translate Fang to French: be kuma woban", "output": "Ils se seraient lavés."}
+{"input": "translate Fang to French: ye Ella ke baghla efime bi kang ?", "output": "Est-ce qu'Ella gardera une éponge ?"}
+{"input": "translate French to Fang: Nous voulons acheter un stylo.", "output": "bi kumu kus skôs"}
+{"input": "translate Fang to French: a tebe ki", "output": "Il ne se lève pas."}
+{"input": "translate Fang to French: ma be wôkh nzèn", "output": "J'ai eu faim."}
+{"input": "translate French to Fang: Vous avez mal aux dents.", "output": "mi wôkh mesong bi tène"}
+{"input": "translate Fang to French: Eyang ke kus ndjas ye ebeign", "output": "Eyang achètera des ciseaux et une règle."}
+{"input": "translate French to Fang: J'ai aimé Mintsa.", "output": "ma be dzing Mintsa"}
+{"input": "translate French to Fang: Nous n'avons pas eu mal à la tête.", "output": "bi be dia wôkh nlô minsim"}
+{"input": "translate French to Fang: Il haïra Mintsa.", "output": "a ke sigh Mintsa"}
+{"input": "translate French to Fang: Tu connaîtras le fang.", "output": "wa ke yeme fang"}
+{"input": "translate French to Fang: Est-ce que Mve Essono a gardé des ciseaux ?", "output": "ye Mve Essono be baghla ndjas ?"}
+{"input": "translate French to Fang: Ils viendront.", "output": "be ke zu"}
+{"input": "translate Fang to French: Olanda-Eyiba vole ki Obiang", "output": "Olanda-Eyiba n'aide pas Obiang."}
+{"input": "translate Fang to French: a ke mane", "output": "Il finira."}
+{"input": "translate French to Fang: Je ne t'aide pas.", "output": "ma vole ki wa"}
+{"input": "translate French to Fang: Nous serions venus à l'école.", "output": "bi kuma zu sikôlô"}
+{"input": "translate French to Fang: Je veux parler fang.", "output": "ma kumu kobe fang"}
+{"input": "translate French to Fang: Est-ce qu'il vendra de la nourriture ?", "output": "ye a ke kuan bidzi ?"}
+{"input": "translate French to Fang: Elle a raconté.", "output": "a be bôm"}
+{"input": "translate Fang to French: be be dia dzing Mve Essono", "output": "Ils n'ont pas aimé Mve Essono."}
+{"input": "translate French to Fang: Il m'a aimé (passé éloigné).", "output": "a ñga dzing ma"}
+{"input": "translate French to Fang: Nous irons à la maison.", "output": "bi ke ke a nda"}
+{"input": "translate Fang to French: Nguema ñga kuan nkor", "output": "Nguema a vendu un téléphone (passé éloigné)."}
+{"input": "translate Fang to French: ma kumu kobe fang", "output": "Je veux parler fang."}
+{"input": "translate Fang to French: be kuan dzé ?", "output": "Qu'est-ce qu'ils vendent ?"}
+{"input": "translate French to Fang: Elle a un crayon.", "output": "a bele étile"}
