@@ -9,9 +9,9 @@ SEED = 42
 GLOBAL_TRAIN_FILE = "/kaggle/input/datasets/faryatgk10/global-data/fang_global_train.jsonl"
 GLOBAL_VAL_FILE = "/kaggle/input/datasets/faryatgk10/global-data/fang_global_validation.jsonl"
 GLOBAL_TEST_FILE = "/kaggle/input/datasets/faryatgk10/test-global/fang_global_test (1).jsonl"
-GREETING_TRAIN_FILE = "/kaggle/input/datasets/faryatgk10/greetings/fang_greetings_train.jsonl"
-GREETING_VAL_FILE = "/kaggle/input/datasets/faryatgk10/greetings/fang_greetings_validation.jsonl"
-GREETING_TEST_FILE = "/kaggle/input/datasets/faryatgk10/greetings/fang_greetings_test.jsonl"
+GREETING_TRAIN_FILE = "/kaggle/input/datasets/faryatgk10/greetings-fang/fang_greetings_train.jsonl"
+GREETING_VAL_FILE = "/kaggle/input/datasets/faryatgk10/greetings-fang/fang_greetings_validation.jsonl"
+GREETING_TEST_FILE = "/kaggle/input/datasets/faryatgk10/greetings-fang/fang_greetings_test.jsonl"
 
 SOURCE_FILES = {
     "global": {
@@ -55,6 +55,16 @@ def clean_text(value):
     return re.sub(r"\s+([?!])", r"\1", value).strip()
 
 
+def normalize_input(value):
+    text = clean_text(value)
+    lowered = text.lower()
+    for prefix in (FANG_PREFIX, FRENCH_PREFIX):
+        if lowered.startswith(prefix.lower()):
+            content = clean_text(text[len(prefix):]).lower()
+            return prefix + unicodedata.normalize("NFC", content)
+    return unicodedata.normalize("NFC", lowered)
+
+
 def canon_fang(value):
     value = clean_text(value).lower()
     value = re.sub(r"[‐-―−]", "-", value)
@@ -74,11 +84,12 @@ def parse_translation(row):
     if row.get("task", "translation") != "translation":
         return None
     text = row.get("input", "")
-    if text.startswith(FANG_PREFIX):
+    lowered = text.lower()
+    if lowered.startswith(FANG_PREFIX.lower()):
         fang = text[len(FANG_PREFIX):]
         french = row.get("output", "")
         direction = "fang_to_french"
-    elif text.startswith(FRENCH_PREFIX):
+    elif lowered.startswith(FRENCH_PREFIX.lower()):
         fang = row.get("output", "")
         french = text[len(FRENCH_PREFIX):]
         direction = "french_to_fang"
@@ -133,8 +144,8 @@ def build_translation_partitions(source_files):
                     "source": source,
                     "partition": partition,
                     "row": {
-                        "input": row["input"],
-                        "output": row["output"],
+                        "input": normalize_input(row["input"]),
+                        "output": clean_text(row["output"]),
                         "task": "translation",
                     },
                 })
@@ -231,8 +242,9 @@ def generate_predictions(tokenizer, model, examples):
     predictions = []
     for start in range(0, len(examples), EVAL_BATCH_SIZE):
         batch = examples[start:start + EVAL_BATCH_SIZE]
+        inputs = [normalize_input(example["input"]) for example in batch]
         encoded = tokenizer(
-            [example["input"] for example in batch],
+            inputs,
             return_tensors="pt",
             padding=True,
             truncation=True,
@@ -356,13 +368,15 @@ def main():
     model = T5ForConditionalGeneration.from_pretrained(PRETRAINED_MODEL)
 
     def preprocess(examples):
+        inputs = [normalize_input(text) for text in examples["input"]]
+        targets = [clean_text(text) for text in examples["output"]]
         model_inputs = tokenizer(
-            examples["input"],
+            inputs,
             max_length=TRANSLATION_INPUT_LENGTH,
             truncation=True,
         )
         labels = tokenizer(
-            text_target=examples["output"],
+            text_target=targets,
             max_length=TRANSLATION_TARGET_LENGTH,
             truncation=True,
         )
