@@ -1,0 +1,102 @@
+{
+  "full": {
+    "rows": 10000,
+    "pairs": 5000,
+    "unique_inputs": 10000,
+    "unique_outputs": 10000,
+    "directions": {
+      "fang_to_french": 5000,
+      "french_to_fang": 5000
+    },
+    "themes": {
+      "travail": 2400,
+      "maison": 2800,
+      "voyage": 2000,
+      "cuisine": 2800
+    },
+    "origins": {
+      "synthetic_from_corpus": 9736,
+      "corpus_lexique": 264
+    }
+  },
+  "partitions": {
+    "train": {
+      "rows": 9000,
+      "pairs": 4500,
+      "unique_inputs": 9000,
+      "unique_outputs": 9000,
+      "directions": {
+        "fang_to_french": 4500,
+        "french_to_fang": 4500
+      },
+      "themes": {
+        "travail": 2160,
+        "maison": 2520,
+        "voyage": 1800,
+        "cuisine": 2520
+      },
+      "origins": {
+        "synthetic_from_corpus": 8754,
+        "corpus_lexique": 246
+      }
+    },
+    "validation": {
+      "rows": 500,
+      "pairs": 250,
+      "unique_inputs": 500,
+      "unique_outputs": 500,
+      "directions": {
+        "fang_to_french": 250,
+        "french_to_fang": 250
+      },
+      "themes": {
+        "travail": 120,
+        "cuisine": 140,
+        "maison": 140,
+        "voyage": 100
+      },
+      "origins": {
+        "synthetic_from_corpus": 492,
+        "corpus_lexique": 8
+      }
+    },
+    "test": {
+      "rows": 500,
+      "pairs": 250,
+      "unique_inputs": 500,
+      "unique_outputs": 500,
+      "directions": {
+        "fang_to_french": 250,
+        "french_to_fang": 250
+      },
+      "themes": {
+        "maison": 140,
+        "cuisine": 140,
+        "travail": 120,
+        "voyage": 100
+      },
+      "origins": {
+        "synthetic_from_corpus": 490,
+        "corpus_lexique": 10
+      }
+    }
+  },
+  "selected_pairs": 5000,
+  "selected_theme_pairs": {
+    "travail": 1200,
+    "maison": 1400,
+    "voyage": 1000,
+    "cuisine": 1400
+  },
+  "unique_pair_fang": 5000,
+  "unique_pair_french": 5000,
+  "existing_fang_overlap": 0,
+  "existing_french_overlap": 0,
+  "held_out_fang_overlap": 0,
+  "held_out_french_overlap": 0,
+  "question_mark_mismatches": 0,
+  "header_like_pairs": 0,
+  "pair_overlap_train_validation": 0,
+  "pair_overlap_train_test": 0,
+  "pair_overlap_validation_test": 0
+}

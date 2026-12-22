@@ -1,0 +1,87 @@
+{
+  "status": "OK",
+  "pairs_total": 181,
+  "rows_total": 362,
+  "rows_by_partition": {
+    "train": 230,
+    "validation": 66,
+    "test": 66
+  },
+  "pairs_by_partition": {
+    "train": 115,
+    "validation": 33,
+    "test": 33
+  },
+  "categories_by_partition": {
+    "train": {
+      "goodbye": 5,
+      "greeting": 14,
+      "how_are_you": 14,
+      "name_exchange": 37,
+      "thanks_politeness": 17,
+      "yes_no": 28
+    },
+    "validation": {
+      "goodbye": 1,
+      "greeting": 4,
+      "how_are_you": 4,
+      "name_exchange": 12,
+      "thanks_politeness": 4,
+      "yes_no": 8
+    },
+    "test": {
+      "goodbye": 1,
+      "greeting": 4,
+      "how_are_you": 4,
+      "name_exchange": 12,
+      "thanks_politeness": 4,
+      "yes_no": 8
+    }
+  },
+  "unique_canonical_inputs": 362,
+  "unique_canonical_outputs_by_direction": 362,
+  "cross_partition_group_overlap": 0,
+  "cross_partition_input_overlap": 0,
+  "held_out_or_excluded_leakage": 0,
+  "essential_train_form_groups_present": [
+    [
+      "bonjour"
+    ],
+    [
+      "merci"
+    ],
+    [
+      "oui"
+    ],
+    [
+      "non"
+    ],
+    [
+      "je vais bien"
+    ],
+    [
+      "comment ca va",
+      "comment ça va"
+    ],
+    [
+      "tu vas bien"
+    ],
+    [
+      "au revoir"
+    ],
+    [
+      "a bientot",
+      "à bientôt"
+    ],
+    [
+      "de rien"
+    ]
+  ],
+  "selection": {
+    "raw_records": 487,
+    "unique_pairs_before_node_selection": 189,
+    "held_out_rejected": 0,
+    "node_rejected": 8
+  },
+  "note": "Forms are extracted from the corpus and existing curated datasets. Native review is still required for augmented or lexical variants."
+}
