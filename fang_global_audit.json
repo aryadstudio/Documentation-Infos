@@ -1,0 +1,103 @@
+{
+  "status": "OK",
+  "rows_by_partition": {
+    "train": 28728,
+    "validation": 1250,
+    "test": 970
+  },
+  "rows_total": 30948,
+  "unique_canonical_inputs": 30948,
+  "translation_rows": 25948,
+  "translation_groups": 12974,
+  "conversation_rows": 5000,
+  "tasks_by_partition": {
+    "train": {
+      "conversation": 4500,
+      "translation": 24228
+    },
+    "validation": {
+      "translation": 1000,
+      "conversation": 250
+    },
+    "test": {
+      "conversation": 250,
+      "translation": 720
+    }
+  },
+  "domains_by_partition": {
+    "train": {
+      "conversation": 4500,
+      "translation": 15228,
+      "thematic": 9000
+    },
+    "validation": {
+      "translation": 500,
+      "thematic": 500,
+      "conversation": 250
+    },
+    "test": {
+      "conversation": 250,
+      "translation": 220,
+      "thematic": 500
+    }
+  },
+  "cross_partition_group_overlap": 0,
+  "cross_partition_input_overlap": 0,
+  "held_out_or_excluded_leakage": 0,
+  "normalization_examples": {
+    "oui_comma_no_space": "oui ça va",
+    "oui_comma_space": "oui ça va",
+    "oui_no_comma": "oui ça va",
+    "question_mark_preserved": true
+  },
+  "selection": {
+    "source_pair_records": 18699,
+    "unique_pairs_before_node_selection": 13706,
+    "selected_pairs_by_partition": {
+      "train": 12114,
+      "test": 360,
+      "validation": 500
+    },
+    "rejected_pairs_by_partition": {
+      "test": 4,
+      "train": 728
+    },
+    "rejected_test_pairs": [
+      {
+        "fang": "be dzeng abak",
+        "french": "Ils/elles cherchent un livre.",
+        "reasons": [
+          "french_node"
+        ]
+      },
+      {
+        "fang": "bi bele abak",
+        "french": "Nous avons un livre.",
+        "reasons": [
+          "french_node"
+        ]
+      },
+      {
+        "fang": "mi kus abak",
+        "french": "Vous achetez un livre.",
+        "reasons": [
+          "french_node"
+        ]
+      },
+      {
+        "fang": "wa kuan abak",
+        "french": "Tu vends un livre.",
+        "reasons": [
+          "french_node"
+        ]
+      }
+    ],
+    "local_pair_duplicates": {
+      "translation_all_unique": 3,
+      "translation_10000": 3,
+      "translation_validation": 0,
+      "original_test": 0
+    }
+  },
+  "note": "The original test.tsv is unchanged. Four duplicate French test variants were consolidated only in the global test file."
+}
